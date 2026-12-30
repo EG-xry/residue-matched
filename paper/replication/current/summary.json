@@ -1,0 +1,88 @@
+{
+  "seed": 20261212,
+  "B": 5000,
+  "bounds": {
+    "sqrt_2sd": [
+      0.6084,
+      1.4884
+    ],
+    "thomson_2sd": [
+      0.5499847221322085,
+      1.3791929330402057
+    ],
+    "emerge": [
+      0.75,
+      1.25
+    ],
+    "linear": [
+      0.61,
+      1.39
+    ],
+    "reciprocal": [
+      0.61,
+      1.639344262295082
+    ],
+    "min30cells": [
+      0.6084,
+      1.4884
+    ],
+    "ng_loss": [
+      0.61,
+      null
+    ]
+  },
+  "thomson_doi": "https://doi.org/10.1016/j.xhgg.2024.100270",
+  "thomson_sha256": "90be5651e7a7f0330a42fcae0981a681faaba6dfcf3651ca61643e8bc6bd2b73",
+  "n_cells": {
+    "high": {
+      "min": 22,
+      "median": 36.0,
+      "max": 51
+    },
+    "low": {
+      "min": 22,
+      "median": 41.0,
+      "max": 56
+    },
+    "reference": {
+      "min": 13,
+      "median": 40.0,
+      "max": 97
+    }
+  },
+  "current_ranges": {
+    "high": {
+      "min": 1.503076,
+      "median": 1.582564,
+      "max": 2.027776
+    },
+    "low": {
+      "min": 0.04397409,
+      "median": 0.20857525,
+      "max": 0.60808804
+    },
+    "reference": {
+      "min": 0.61606801,
+      "median": 0.94595076,
+      "max": 1.4884
+    }
+  },
+  "calls": {
+    "high": {
+      "lof": 23,
+      "neutral": 0,
+      "gof": 0
+    },
+    "low": {
+      "lof": 190,
+      "neutral": 0,
+      "gof": 0
+    },
+    "reference": {
+      "lof": 240,
+      "neutral": 5,
+      "gof": 0
+    }
+  },
+  "n_above_2.08": 0
+}

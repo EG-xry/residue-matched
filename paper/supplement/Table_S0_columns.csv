@@ -1,0 +1,356 @@
+table,column,description
+Table_S10a_kcnh2_variants.csv,h2_hgvs_protein,KCNH2 protein substitution as reported in Ng et al. Table S1
+Table_S10a_kcnh2_variants.csv,h2_variant,One-letter amino acid substitution on KCNH2 MANE Select ENST00000262186
+Table_S10a_kcnh2_variants.csv,h2_current,"Normalized peak tail current density at −50 mV divided by wild type, on the back-transformed scale, from Ng et al. Table S1"
+Table_S10a_kcnh2_variants.csv,h2_n_cells,Number of cells reported for this substitution in Ng et al. Table S1
+Table_S10a_kcnh2_variants.csv,h2_deactivation,Normalized current at 500 ms divided by peak current. Blank if unavailable in Table S1
+Table_S10a_kcnh2_variants.csv,h2_inactivation,Normalized ratio of tail currents at −50 and −120 mV. Blank if unavailable in Table S1
+Table_S10a_kcnh2_variants.csv,h2_dv,Half-activation voltage shift from wild type in mV. Blank if unavailable in Table S1
+Table_S10a_kcnh2_variants.csv,h2_position,"KCNH2 amino acid position, 27 through 103"
+Table_S10a_kcnh2_variants.csv,h2_alphamissense,AlphaMissense score averaged over single-nucleotide alleles encoding this substitution
+Table_S10a_kcnh2_variants.csv,h2_esm1b_llr,Mean ESM-1b log likelihood ratio across encoding alleles. The AUROC analysis reverses its sign
+Table_S10a_kcnh2_variants.csv,h2_revel,Mean REVEL score across encoding alleles
+Table_S10a_kcnh2_variants.csv,h2_mutpred2,Mean MutPred2 score across encoding alleles
+Table_S10a_kcnh2_variants.csv,h2_primateai,Mean PrimateAI score across encoding alleles
+Table_S10a_kcnh2_variants.csv,h2_cadd_phred,Mean CADD PHRED score across encoding alleles
+Table_S10a_kcnh2_variants.csv,h2_logofunc_neutral,LoGoFunc neutral probability averaged across encoding alleles
+Table_S10a_kcnh2_variants.csv,h2_logofunc_gof,LoGoFunc gain-of-function probability averaged across encoding alleles
+Table_S10a_kcnh2_variants.csv,h2_logofunc_lof,LoGoFunc loss-of-function probability averaged across encoding alleles
+Table_S10a_kcnh2_variants.csv,h2_n_snv,Number of distinct GRCh38 single-nucleotide alleles mapped to this substitution
+Table_S10a_kcnh2_variants.csv,h2_current_bin,"Amplitude relative to wild type. Low is below 0.6084, reference is 0.6084 through 1.4884, high is above 1.4884. The high bin is exploratory"
+Table_S10a_kcnh2_variants.csv,h2_logofunc_call,Class with the highest mean LoGoFunc probability across encoding alleles
+Table_S10b_kcnh2_auroc.csv,h2_rule,"Reference intervals on the wild-type scale are 0.6084–1.4884 for sqrt_2sd, approximately 0.5500–1.3792 for thomson_2sd, 0.75–1.25 for emerge, 0.61–1.39 for linear and 0.61–1/0.61 for reciprocal. min30cells uses sqrt_2sd with at least 30 cells. ng_loss splits at 0.61 or below against all higher currents"
+Table_S10b_kcnh2_auroc.csv,h2_score,"Score ranked with higher values positive. LoGoFunc is 1 minus neutral probability. Its margin is gain minus loss, neutral uses neutral probability and conditional is gain divided by gain plus loss. ESM-1b is sign reversed"
+Table_S10b_kcnh2_auroc.csv,h2_contrast,Positive amplitude group versus negative group. Partial low spans 0.32 to below 0.6084 of wild type
+Table_S10b_kcnh2_auroc.csv,h2_scope,Pooled includes all cross-group pairs. Eligible pool restricts pooling to sites with both groups. Within residue averages site AUROCs with weights n_pos × n_neg / (1 + n_pos + n_neg) within each site. Common sites equal gives equal weight to each site containing all three groups
+Table_S10b_kcnh2_auroc.csv,h2_n_pos,Number of positive substitutions contributing to this AUROC
+Table_S10b_kcnh2_auroc.csv,h2_n_neg,Number of negative substitutions contributing to this AUROC
+Table_S10b_kcnh2_auroc.csv,h2_residues,Distinct residue positions contributing to this estimate
+Table_S10b_kcnh2_auroc.csv,h2_pairs,"Unweighted count of positive-negative pairs, restricted to shared positions in within-residue analyses"
+Table_S10b_kcnh2_auroc.csv,h2_auroc,Area under the ROC curve. Tied scores count as one half
+Table_S10b_kcnh2_auroc.csv,h2_lo,Lower limit of the unadjusted 95% residue bootstrap percentile interval for this estimate or paired difference
+Table_S10b_kcnh2_auroc.csv,h2_hi,Upper limit of the unadjusted 95% residue bootstrap percentile interval for this estimate or paired difference
+Table_S10b_kcnh2_auroc.csv,h2_valid_bootstraps,Number of finite estimates among 5000 bootstrap resamples of the 77 positions
+Table_S10c_kcnh2_differences.csv,h2_comparison,Paired AUROC comparison under sqrt_2sd. Low minus high detection uses the same score against reference. Margin minus neutral compares LoGoFunc scores for the same contrast
+Table_S10c_kcnh2_differences.csv,h2_scope,Pooled includes all cross-group pairs. Eligible pool restricts pooling to sites with both groups. Within residue averages site AUROCs with weights n_pos × n_neg / (1 + n_pos + n_neg) within each site. Common sites equal gives equal weight to each site containing all three groups
+Table_S10c_kcnh2_differences.csv,h2_score_a,"Score in the first AUROC, defined as in Table S10b"
+Table_S10c_kcnh2_differences.csv,h2_contrast_a,"First positive versus negative amplitude comparison, as in Table S10b"
+Table_S10c_kcnh2_differences.csv,h2_score_b,"Score in the second AUROC, defined as in Table S10b"
+Table_S10c_kcnh2_differences.csv,h2_contrast_b,"Second positive versus negative amplitude comparison, as in Table S10b"
+Table_S10c_kcnh2_differences.csv,h2_auc_a,First AUROC under sqrt_2sd
+Table_S10c_kcnh2_differences.csv,h2_auc_b,Second AUROC under sqrt_2sd
+Table_S10c_kcnh2_differences.csv,h2_difference,"First AUROC minus second AUROC, with the same bootstrap samples used for both"
+Table_S10c_kcnh2_differences.csv,h2_lo,Lower limit of the unadjusted 95% residue bootstrap percentile interval for this estimate or paired difference
+Table_S10c_kcnh2_differences.csv,h2_hi,Upper limit of the unadjusted 95% residue bootstrap percentile interval for this estimate or paired difference
+Table_S10c_kcnh2_differences.csv,h2_valid_bootstraps,Number of finite estimates among 5000 bootstrap resamples of the 77 positions
+Table_S10d_kcnh2_support.csv,h2_rule,"Reference intervals on the wild-type scale are 0.6084–1.4884 for sqrt_2sd, approximately 0.5500–1.3792 for thomson_2sd, 0.75–1.25 for emerge, 0.61–1.39 for linear and 0.61–1/0.61 for reciprocal. min30cells uses sqrt_2sd with at least 30 cells. ng_loss splits at 0.61 or below against all higher currents"
+Table_S10d_kcnh2_support.csv,h2_high,Number of substitutions with current above the upper bound. ng_loss uses no upper bound
+Table_S10d_kcnh2_support.csv,h2_low,"Number of substitutions with current below the lower bound, including the boundary for ng_loss"
+Table_S10d_kcnh2_support.csv,h2_reference,Number of substitutions in the reference interval for this rule
+Table_S10d_kcnh2_support.csv,h2_high_sites,Positions with at least one high-current substitution
+Table_S10d_kcnh2_support.csv,h2_low_sites,Positions with at least one low-current substitution
+Table_S10d_kcnh2_support.csv,h2_ref_sites,Positions with at least one reference-range substitution
+Table_S10d_kcnh2_support.csv,h2_high_ref_sites,Positions with both high and reference-range substitutions
+Table_S10d_kcnh2_support.csv,h2_low_ref_sites,Positions with both low and reference-range substitutions
+Table_S10d_kcnh2_support.csv,h2_high_low_sites,Positions with both high and low substitutions
+Table_S10d_kcnh2_support.csv,h2_all_three_sites,Positions containing substitutions in all three amplitude groups
+Table_S11_channel_comparisons.csv,gene,Gene symbol
+Table_S11_channel_comparisons.csv,comparison_scope,"Pooled across all scored variants, pooled on eligible positions for each contrast, compared within residues with van Elteren weights, or within all three classes on shared positions with equal site weights"
+Table_S11_channel_comparisons.csv,score,Score evaluated. LoGoFunc denotes 1 minus P(neutral). LoGoFunc direction denotes P(GoF) minus P(LoF). ESM-1b uses the negative log likelihood ratio
+Table_S11_channel_comparisons.csv,low_sites,Distinct residues contributing to the lower versus reference comparison
+Table_S11_channel_comparisons.csv,high_sites,Distinct residues contributing to the upper versus reference comparison
+Table_S11_channel_comparisons.csv,low_minus_high,Detection AUROC for lower versus reference minus detection AUROC for upper versus reference. Positive differences favour lower values. KCNH2 uses sqrt_2sd and KCNQ1 uses the SNV set
+Table_S11_channel_comparisons.csv,lo,Lower bound of the 95% interval from resampling residues
+Table_S11_channel_comparisons.csv,hi,Upper bound of the 95% interval from resampling residues
+Table_S11_channel_comparisons.csv,n_boot,"Number of residue bootstrap draws with a defined estimate out of 5,000"
+Table_S12_permutation.csv,gene,Gene symbol
+Table_S12_permutation.csv,dataset,Main assay panel or extended KCNQ1 coverage for AlphaMissense
+Table_S12_permutation.csv,score,Predictor used for ranking. LoGoFunc uses 1 minus P(neutral). ESM-1b uses the negative log likelihood ratio
+Table_S12_permutation.csv,contrast,Low or high activity compared with reference. The opposite tail is excluded before ranking
+Table_S12_permutation.csv,n_pos,Scored substitutions in the specified low or high group
+Table_S12_permutation.csv,n_neg,Scored reference substitutions
+Table_S12_permutation.csv,n_sites,Distinct residues with at least one scored substitution in either group
+Table_S12_permutation.csv,mixed_sites,Residues with scored substitutions from both groups
+Table_S12_permutation.csv,mixed_pos,Low or high substitutions at residues with both groups
+Table_S12_permutation.csv,mixed_neg,Reference substitutions at residues with both groups
+Table_S12_permutation.csv,observed_auroc,"Pooled AUROC for ranking the specified group above reference, with half credit for ties"
+Table_S12_permutation.csv,expected_auroc,"Exact mean pooled AUROC under random reassignment of the two labels within each residue, preserving the group counts there"
+Table_S12_permutation.csv,null_lo,2.5th percentile of pooled AUROCs under permutation within residues
+Table_S12_permutation.csv,null_hi,97.5th percentile of pooled AUROCs under permutation within residues
+Table_S12_permutation.csv,observed_minus_expected,Observed pooled AUROC minus the exact permutation expectation
+Table_S12_permutation.csv,n_permutations,Random label assignments used to estimate the permutation percentiles
+Table_S13a_surface_variants.csv,gene,KCNQ1 or KCNH2
+Table_S13a_surface_variants.csv,variant,Amino acid substitution in one letter notation for the indicated channel
+Table_S13a_surface_variants.csv,position,Residue number in the indicated channel
+Table_S13a_surface_variants.csv,surface_source_row,"Row number in the original KCNQ1 CSV or KCNH2 worksheet, counting from 1 and including all header rows"
+Table_S13a_surface_variants.csv,surface_value,Cell surface abundance or trafficking score for the variant expressed alone
+Table_S13a_surface_variants.csv,surface_class,"KCNQ1 category relative to the surface reference range of 0.610 to 1.290. For KCNH2, le50 is at most 0.50, gt50_le61 is above 0.50 through 0.61 and gt61 is above 0.61"
+Table_S13a_surface_variants.csv,function_value,KCNQ1 function score for the variant alone or KCNH2 heterozygous tail current relative to wild type
+Table_S13a_surface_variants.csv,function_group,"Low, reference, high or missing activity under the functional assay thresholds"
+Table_S13a_surface_variants.csv,drug_flag,Drug binding indicator supplied with the KCNQ1 map. Blank for KCNH2
+Table_S13a_surface_variants.csv,matched_status,Eligibility or reason for exclusion from the seven predictor panel
+Table_S13a_surface_variants.csv,extended_status,Eligibility or reason for exclusion from the extended KCNQ1 AlphaMissense panel
+Table_S13a_surface_variants.csv,q1_reference,KCNQ1 surface abundance from 0.610 to 1.290 inclusive. Blank for KCNH2
+Table_S13a_surface_variants.csv,ng_gt50,KCNH2 trafficking above 0.50. Blank for KCNQ1
+Table_S13a_surface_variants.csv,ng_gt61,KCNH2 trafficking above 0.61. Blank for KCNQ1
+Table_S13b_surface.csv,gene,KCNQ1 or KCNH2
+Table_S13b_surface.csv,panel,Matched panel of seven predictors or extended KCNQ1 coverage for AlphaMissense
+Table_S13b_surface.csv,surface_rule,"Retention criterion defined in S13a by q1_reference, ng_gt50 or ng_gt61"
+Table_S13b_surface.csv,score,Predictor used for ranking. LoGoFunc uses 1 minus P(neutral). ESM-1b uses the negative log likelihood ratio
+Table_S13b_surface.csv,stage,"Baseline uses the original shared residues. The before and after estimates use residues retaining all three groups after filtering, with either all original or only retained substitutions"
+Table_S13b_surface.csv,pool_low,Low substitutions before requiring shared residues. Blank for same_sites_before
+Table_S13b_surface.csv,pool_reference,Reference substitutions before requiring shared residues. Blank for same_sites_before
+Table_S13b_surface.csv,pool_high,High substitutions before requiring shared residues. Blank for same_sites_before
+Table_S13b_surface.csv,n_sites,"Residues contributing low, reference and high substitutions to the equal weight comparison"
+Table_S13b_surface.csv,n_low,Low substitutions contributing at shared residues
+Table_S13b_surface.csv,n_reference,Reference substitutions contributing at shared residues
+Table_S13b_surface.csv,n_high,High substitutions contributing at shared residues
+Table_S13b_surface.csv,low_auc,"AUROC for ranking low above reference within residues, with equal weight for each shared residue"
+Table_S13b_surface.csv,low_lo,Lower 95% bootstrap bound for low_auc
+Table_S13b_surface.csv,low_hi,Upper 95% bootstrap bound for low_auc
+Table_S13b_surface.csv,high_auc,"AUROC for ranking high above reference within residues, with equal weight for each shared residue"
+Table_S13b_surface.csv,high_lo,Lower 95% bootstrap bound for high_auc
+Table_S13b_surface.csv,high_hi,Upper 95% bootstrap bound for high_auc
+Table_S13b_surface.csv,low_minus_high,Low versus reference AUROC minus high versus reference AUROC at shared residues
+Table_S13b_surface.csv,lo,Lower 95% residue bootstrap bound for low_minus_high
+Table_S13b_surface.csv,hi,Upper 95% residue bootstrap bound for low_minus_high
+Table_S13b_surface.csv,paired_change,Difference in low_minus_high after versus before surface filtering at the same residues. Reported on same_sites_after rows
+Table_S13b_surface.csv,change_lo,Lower 95% residue bootstrap bound for paired_change
+Table_S13b_surface.csv,change_hi,Upper 95% residue bootstrap bound for paired_change
+Table_S13b_surface.csv,n_boot,Number of bootstrap resamples of residues
+Table_S13b_surface.csv,sparse,True when fewer than ten residues contribute all three groups
+Table_S13b_surface.csv,pair_low_sites,"Residues with both low and reference substitutions, regardless of high coverage. Blank for same_sites_before"
+Table_S13b_surface.csv,pair_low_auc,AUROC for low versus reference at their eligible residues with van Elteren weights
+Table_S13b_surface.csv,pair_low_lo,Lower 95% residue bootstrap bound for pair_low_auc
+Table_S13b_surface.csv,pair_low_hi,Upper 95% residue bootstrap bound for pair_low_auc
+Table_S13b_surface.csv,pair_high_sites,"Residues with both high and reference substitutions, regardless of low coverage. Blank for same_sites_before"
+Table_S13b_surface.csv,pair_high_auc,AUROC for high versus reference at their eligible residues with van Elteren weights
+Table_S13b_surface.csv,pair_high_lo,Lower 95% residue bootstrap bound for pair_high_auc
+Table_S13b_surface.csv,pair_high_hi,Upper 95% residue bootstrap bound for pair_high_auc
+Table_S1_panel_variants.csv,gene,Gene symbol
+Table_S1_panel_variants.csv,clinvar_variation_id,"ClinVar Variation ID; for the two PIEZO1 variants taken from the literature, the GRCh38 variant in place of an ID"
+Table_S1_panel_variants.csv,clinvar_title,"Name of the ClinVar record: MANE Select transcript, coding change and protein change (HGVS)"
+Table_S1_panel_variants.csv,protein_change,"Protein change in one letter code, numbered on the MANE Select protein"
+Table_S1_panel_variants.csv,grch38_variant,"Chromosome, position, reference and alternate allele on GRCh38"
+Table_S1_panel_variants.csv,mechanism_label,Mechanism assigned to the variant in the panel: GoF or LoF
+Table_S1_panel_variants.csv,clinvar_classification,Germline classification in ClinVar on the retrieval date
+Table_S1_panel_variants.csv,clinvar_review_status,Review status of that classification in ClinVar
+Table_S1_panel_variants.csv,clinvar_conditions,"Every condition named in the ClinVar record, separated by vertical bars"
+Table_S1_panel_variants.csv,disorders_with_mechanism,"The conditions among them that Table S4a assigns a mechanism, with that mechanism"
+Table_S1_panel_variants.csv,source_pubmed,PubMed identifiers of the sources for the mechanism of the disorder or of the variant
+Table_S1_panel_variants.csv,clinvar_retrieved,Date the ClinVar record was retrieved
+Table_S1_panel_variants.csv,premps_ddg_kcal_per_mol,"PremPS ddG on the AlphaFold model of the protein, kcal/mol, positive when destabilising"
+Table_S1_panel_variants.csv,cadd_score,"CADD version 1.7, PHRED scaled"
+Table_S1_panel_variants.csv,esm1b_negative_llr,"ESM-1b log likelihood ratio with its sign reversed, so that higher is more damaging"
+Table_S1_panel_variants.csv,alphamissense_score,AlphaMissense pathogenicity
+Table_S1_panel_variants.csv,eve_score_asm,EVE score
+Table_S1_panel_variants.csv,revel_score,REVEL score
+Table_S1_panel_variants.csv,primateai_score,"PrimateAI score (the 2018 model, dbNSFP column PrimateAI_score)"
+Table_S1_panel_variants.csv,mutpred2_score,MutPred2 score
+Table_S1_panel_variants.csv,v2p_pathogenic,V2P probability of pathogenicity
+Table_S1_panel_variants.csv,LoGoFunc_GOF,LoGoFunc probability of gain of function
+Table_S1_panel_variants.csv,LoGoFunc_LOF,LoGoFunc probability of loss of function
+Table_S1_panel_variants.csv,LoGoFunc_neutral,LoGoFunc probability of neutral
+Table_S1_panel_variants.csv,pred_cadd,Call derived from the CADD score with the thresholds of Table A2
+Table_S1_panel_variants.csv,pred_esm1b,Call derived from the ESM-1b score with the thresholds of Table A2
+Table_S1_panel_variants.csv,pred_alphamissense,Call derived from the AlphaMissense score with the thresholds of Table A2
+Table_S1_panel_variants.csv,pred_eve,Class issued by EVE; unknown when EVE gives no score
+Table_S1_panel_variants.csv,pred_revel,Call derived from the REVEL score with the thresholds of Table A2
+Table_S1_panel_variants.csv,pred_primateai,Call derived from the PrimateAI score with the thresholds of Table A2
+Table_S1_panel_variants.csv,pred_mutpred2,Call derived from the MutPred2 score with the thresholds of Table A2
+Table_S1_panel_variants.csv,pred_v2p,Binary call using the V2P reference threshold of 0.3985216152439556. Higher scores and equality count as pathogenic
+Table_S1_panel_variants.csv,pred_logofunc_path,"Historical panel rule. An argmax GoF or LoF must meet its lower prediction limit and exceed P(neutral) by at least 0.05. A neutral argmax must meet its lower limit. Other calls are ambiguous. TRPC6 uses 0.70 for GoF and LoF, 0.55 for neutral"
+Table_S1_panel_variants.csv,logofunc_class_call,"LoGoFunc class with the highest probability: gof, lof or neutral"
+Table_S1_panel_variants.csv,structure_entry,Protein Data Bank entry used to place the variant on the assembled channel
+Table_S1_panel_variants.csv,mapped_on_structure,True when the residue is resolved in that entry
+Table_S1_panel_variants.csv,at_subunit_interface,True when the residue loses more than 5 square angstrom of accessible surface on assembly
+Table_S1_panel_variants.csv,ddg_C_cryoem_chain,"PremPS ddG on one chain of the experimental structure, kcal/mol"
+Table_S1_panel_variants.csv,ddg_D_cryoem_assembly,"PremPS ddG on the assembly of channel subunits, substitution in one subunit, kcal/mol"
+Table_S1_panel_variants.csv,d_minus_c,"Assembly ddG minus single chain ddG, kcal/mol"
+Table_S2_kcnq4_assay_variants.csv,variant,Protein change in one letter code (UniProt P56696)
+Table_S2_kcnq4_assay_variants.csv,hgvs_protein,Protein change in HGVS three letter form
+Table_S2_kcnq4_assay_variants.csv,transcript,Ensembl transcript the scores refer to (MANE Select)
+Table_S2_kcnq4_assay_variants.csv,position,Residue number
+Table_S2_kcnq4_assay_variants.csv,segment,Segment of the channel that holds the residue
+Table_S2_kcnq4_assay_variants.csv,assay_class,"Functional class from the source study: current_reduced, current_enhanced, gating_right, gating_left or normal"
+Table_S2_kcnq4_assay_variants.csv,size_class,"As assay_class, with reduced current divided into loss_near_total (below 0.25 of wild type) and loss_partial"
+Table_S2_kcnq4_assay_variants.csv,current,"Current at +40 mV relative to wild type, variant expressed alone"
+Table_S2_kcnq4_assay_variants.csv,current_sem,Standard error of that current
+Table_S2_kcnq4_assay_variants.csv,n_cells,Cells recorded with the variant expressed alone
+Table_S2_kcnq4_assay_variants.csv,dv,"Shift in half activation voltage against wild type in mV, variant expressed alone; empty when no activation curve was fitted"
+Table_S2_kcnq4_assay_variants.csv,dv_sem,Standard error of that shift
+Table_S2_kcnq4_assay_variants.csv,co_current,Current relative to wild type when the variant is co-expressed with wild type; measured for altered variants only
+Table_S2_kcnq4_assay_variants.csv,co_current_sem,Standard error of the co-expressed current
+Table_S2_kcnq4_assay_variants.csv,co_n,Cells recorded in co-expression
+Table_S2_kcnq4_assay_variants.csv,co_dv,"Shift in half activation voltage in co-expression, mV"
+Table_S2_kcnq4_assay_variants.csv,co_dv_sem,Standard error of that shift
+Table_S2_kcnq4_assay_variants.csv,structure,Structure and chain on which the published stability values were computed
+Table_S2_kcnq4_assay_variants.csv,structure_type,"PDB for an experimental structure, AF for the AlphaFold model"
+Table_S2_kcnq4_assay_variants.csv,FoldX_sub,"FoldX ddG on the single subunit, kcal/mol"
+Table_S2_kcnq4_assay_variants.csv,FoldX_comp,"FoldX ddG on the full assembly, kcal/mol"
+Table_S2_kcnq4_assay_variants.csv,Rosetta_sub,Rosetta ddG on the single subunit
+Table_S2_kcnq4_assay_variants.csv,Rosetta_comp,Rosetta ddG on the full assembly
+Table_S2_kcnq4_assay_variants.csv,Foldetta_sub,Foldetta ddG on the single subunit
+Table_S2_kcnq4_assay_variants.csv,Foldetta_comp,Foldetta ddG on the full assembly
+Table_S2_kcnq4_assay_variants.csv,alphamissense,AlphaMissense pathogenicity
+Table_S2_kcnq4_assay_variants.csv,esm1b_llr,ESM-1b log likelihood ratio as distributed (negative when damaging)
+Table_S2_kcnq4_assay_variants.csv,revel,REVEL score
+Table_S2_kcnq4_assay_variants.csv,cadd_phred,"CADD version 1.7, PHRED scaled"
+Table_S2_kcnq4_assay_variants.csv,mutpred2,MutPred2 score
+Table_S2_kcnq4_assay_variants.csv,primateai,PrimateAI score (the 2018 model)
+Table_S2_kcnq4_assay_variants.csv,logofunc_neutral,LoGoFunc probability of neutral
+Table_S2_kcnq4_assay_variants.csv,logofunc_gof,LoGoFunc probability of gain of function
+Table_S2_kcnq4_assay_variants.csv,logofunc_lof,LoGoFunc probability of loss of function
+Table_S2_kcnq4_assay_variants.csv,logofunc_call,LoGoFunc class with the highest probability
+Table_S2_kcnq4_assay_variants.csv,clinvar,"Aggregate germline classification per matching ClinVar SNV, in the order of clinvar_ids on 12 December 2026. Vertical bars separate alleles. Blank means no matching SNV. No germline classification means an SNV record lacking this field"
+Table_S2_kcnq4_assay_variants.csv,clinvar_ids,"ClinVar Variation IDs of matching single nucleotide variants on NM_004700.4, separated by vertical bars. See S7"
+Table_S2_kcnq4_assay_variants.csv,clinvar_other_ids,ClinVar Variation IDs of multibase changes encoding the same substitution. Only the any-allele sensitivity analysis includes these additional records
+Table_S2_kcnq4_assay_variants.csv,clinvar_plp,"True if at least one matching SNV has an aggregate germline classification of pathogenic, likely pathogenic or pathogenic/likely pathogenic. Other alleles at the same protein substitution can differ"
+Table_S2_kcnq4_assay_variants.csv,in_panel,True when the variant is in the clinical panel
+Table_S3_kcnq4_auroc.csv,set,Restriction or comparison used to estimate the AUROC. See Section 2.3 and Supplementary Note 2
+Table_S3_kcnq4_auroc.csv,score,Score evaluated. LoGoFunc denotes 1 minus P(neutral). LoGoFunc direction denotes P(GoF) minus P(LoF). ESM-1b uses the negative log likelihood ratio
+Table_S3_kcnq4_auroc.csv,contrast,"Classes compared. AUROC counts the fraction of pairs in which the first group scores higher, with half weight for ties"
+Table_S3_kcnq4_auroc.csv,n_pos,Number scored in the first class under this restriction. See component rows for paired differences
+Table_S3_kcnq4_auroc.csv,n_neg,Number scored in the comparator class under this restriction. See component rows for paired differences
+Table_S3_kcnq4_auroc.csv,auroc,Area under the receiver operating characteristic curve
+Table_S3_kcnq4_auroc.csv,lo,Lower bound of the 95% interval from resampling residues
+Table_S3_kcnq4_auroc.csv,hi,Upper bound of the 95% interval from resampling residues
+Table_S3_kcnq4_auroc.csv,residues,Residues that hold variants of both classes (within residue comparisons only)
+Table_S4a_disorder_mechanisms.csv,gene,Gene symbol
+Table_S4a_disorder_mechanisms.csv,clinvar_condition,Condition name as written in ClinVar
+Table_S4a_disorder_mechanisms.csv,mechanism,"Mechanism assigned to variants whose record names this condition: GoF, LoF, or both when the name covers disorders of both kinds"
+Table_S4a_disorder_mechanisms.csv,inheritance,Mode of inheritance of the disorder
+Table_S4a_disorder_mechanisms.csv,basis,What the cited sources report about channel activity in the disorder
+Table_S4a_disorder_mechanisms.csv,source_pubmed,PubMed identifiers of the sources for the mechanism of the disorder or of the variant
+Table_S4b_panel_variant_selection.csv,gene,Gene symbol
+Table_S4b_panel_variant_selection.csv,clinvar_variation_id,"ClinVar Variation ID; for the two PIEZO1 variants taken from the literature, the GRCh38 variant in place of an ID"
+Table_S4b_panel_variant_selection.csv,protein_change,"Protein change in one letter code, numbered on the MANE Select protein"
+Table_S4b_panel_variant_selection.csv,clinvar_title,"Name of the ClinVar record: MANE Select transcript, coding change and protein change (HGVS)"
+Table_S4b_panel_variant_selection.csv,clinvar_classification,Germline classification in ClinVar on the retrieval date
+Table_S4b_panel_variant_selection.csv,clinvar_review_status,Review status of that classification in ClinVar
+Table_S4b_panel_variant_selection.csv,clinvar_conditions,"Every condition named in the ClinVar record, separated by vertical bars"
+Table_S4b_panel_variant_selection.csv,disorders_with_mechanism,"The conditions among them that Table S4a assigns a mechanism, with that mechanism"
+Table_S4b_panel_variant_selection.csv,label,Disorder mechanism assigned under the historical panel rule in Supplementary Note 1. Empty for excluded variants
+Table_S4b_panel_variant_selection.csv,included,True when the variant is in the panel
+Table_S4b_panel_variant_selection.csv,reason,"Why the variant stays, was relabelled or was left out"
+Table_S4b_panel_variant_selection.csv,source_pubmed,PubMed identifiers of the sources for the mechanism of the disorder or of the variant
+Table_S4b_panel_variant_selection.csv,endpoint_note,Variant-specific observations that motivated the sensitivity analysis omitting entries with disputed functional interpretation
+Table_S4b_panel_variant_selection.csv,LoGoFunc_GOF,LoGoFunc probability of gain of function
+Table_S4b_panel_variant_selection.csv,LoGoFunc_LOF,LoGoFunc probability of loss of function
+Table_S4b_panel_variant_selection.csv,LoGoFunc_neutral,LoGoFunc probability of neutral
+Table_S4b_panel_variant_selection.csv,logofunc_class_call,"LoGoFunc class with the highest probability: gof, lof or neutral"
+Table_S4c_panel_sensitivity.csv,panel_rule,Variant selection or aggregation rule for the clinical panel
+Table_S4c_panel_sensitivity.csv,n,Number of observations under the specified rule
+Table_S4c_panel_sensitivity.csv,n_gof,Observations with a disorder-based GoF label
+Table_S4c_panel_sensitivity.csv,n_lof,Observations with a disorder-based LoF label
+Table_S4c_panel_sensitivity.csv,mixed_lof,Observations with a LoF label in genes containing both disorder labels under this rule
+Table_S4c_panel_sensitivity.csv,mixed_lof_correct,LoF observations in mixed genes whose highest LoGoFunc probability is LoF
+Table_S4c_panel_sensitivity.csv,logofunc_correct,Observations for which the highest LoGoFunc probability matches the disorder label
+Table_S4c_panel_sensitivity.csv,gene_majority_correct,"Matches to the more frequent label within each gene on the same sample, assigning GoF in ties"
+Table_S4c_panel_sensitivity.csv,panel_note,Definition of the panel sensitivity comparison
+Table_S5_benign_variants.csv,gene,Gene symbol
+Table_S5_benign_variants.csv,clinvar_variation_id,"ClinVar Variation ID; for the two PIEZO1 variants taken from the literature, the GRCh38 variant in place of an ID"
+Table_S5_benign_variants.csv,protein_change,"Protein change in one letter code, numbered on the MANE Select protein"
+Table_S5_benign_variants.csv,grch38_variant,"Chromosome, position, reference and alternate allele on GRCh38"
+Table_S5_benign_variants.csv,cadd_score,"CADD version 1.7, PHRED scaled"
+Table_S5_benign_variants.csv,esm1b_negative_llr,"ESM-1b log likelihood ratio with its sign reversed, so that higher is more damaging"
+Table_S5_benign_variants.csv,alphamissense_score,AlphaMissense pathogenicity
+Table_S5_benign_variants.csv,eve_score_asm,EVE score
+Table_S5_benign_variants.csv,revel_score,REVEL score
+Table_S5_benign_variants.csv,primateai_score,"PrimateAI score (the 2018 model, dbNSFP column PrimateAI_score)"
+Table_S5_benign_variants.csv,mutpred2_score,MutPred2 score
+Table_S5_benign_variants.csv,v2p_pathogenic,V2P probability of pathogenicity
+Table_S5_benign_variants.csv,LoGoFunc_GOF,LoGoFunc probability of gain of function
+Table_S5_benign_variants.csv,LoGoFunc_LOF,LoGoFunc probability of loss of function
+Table_S5_benign_variants.csv,LoGoFunc_neutral,LoGoFunc probability of neutral
+Table_S5_benign_variants.csv,pred_cadd,Call derived from the CADD score with the thresholds of Table A2
+Table_S5_benign_variants.csv,pred_esm1b,Call derived from the ESM-1b score with the thresholds of Table A2
+Table_S5_benign_variants.csv,pred_alphamissense,Call derived from the AlphaMissense score with the thresholds of Table A2
+Table_S5_benign_variants.csv,pred_eve,Class issued by EVE; unknown when EVE gives no score
+Table_S5_benign_variants.csv,pred_revel,Call derived from the REVEL score with the thresholds of Table A2
+Table_S5_benign_variants.csv,pred_primateai,Call derived from the PrimateAI score with the thresholds of Table A2
+Table_S5_benign_variants.csv,pred_mutpred2,Call derived from the MutPred2 score with the thresholds of Table A2
+Table_S5_benign_variants.csv,pred_v2p,Binary call using the V2P reference threshold of 0.3985216152439556. Higher scores and equality count as pathogenic
+Table_S5_benign_variants.csv,pred_logofunc_path,"Historical panel rule. An argmax GoF or LoF must meet its lower prediction limit and exceed P(neutral) by at least 0.05. A neutral argmax must meet its lower limit. Other calls are ambiguous. TRPC6 uses 0.70 for GoF and LoF, 0.55 for neutral"
+Table_S6_score_thresholds.csv,method,Predictor
+Table_S6_score_thresholds.csv,threshold,Score threshold
+Table_S6_score_thresholds.csv,level,"Meaning of the threshold: the developers' class, or the calibrated strength of evidence for pathogenicity"
+Table_S6_score_thresholds.csv,variants_at_or_above,KCNQ4 variants with a score at or above the threshold
+Table_S6_score_thresholds.csv,of_which_normal,Those among them that are normal on both measurements of the assay
+Table_S6_score_thresholds.csv,pct_normal,The same as a percentage
+Table_S6_score_thresholds.csv,likelihood_ratio_altered,Share of altered variants at or above the threshold divided by the share of normal variants
+Table_S6_score_thresholds.csv,pct_of_current_reduced,Percentage of reduced current variants at or above the threshold
+Table_S6_score_thresholds.csv,pct_of_gating_right,Percentage of rightward shift variants at or above the threshold
+Table_S6_score_thresholds.csv,pct_of_current_enhanced,Percentage of enhanced current variants at or above the threshold
+Table_S6_score_thresholds.csv,pct_of_gating_left,Percentage of leftward shift variants at or above the threshold
+Table_S6_score_thresholds.csv,pct_of_normal,Percentage of normal variants at or above the threshold
+Table_S6_score_thresholds.csv,n_of_current_reduced,Number of reduced current variants at or above the threshold
+Table_S6_score_thresholds.csv,n_of_gating_right,Number of rightward shift variants at or above the threshold
+Table_S6_score_thresholds.csv,n_of_current_enhanced,Number of enhanced current variants at or above the threshold
+Table_S6_score_thresholds.csv,n_of_gating_left,Number of leftward shift variants at or above the threshold
+Table_S6_score_thresholds.csv,n_of_normal,Number of normal variants at or above the threshold
+Table_S7_clinvar_alleles.csv,variant,Protein change in one letter code (UniProt P56696)
+Table_S7_clinvar_alleles.csv,clinvar_variation_id,"ClinVar Variation ID; for the two PIEZO1 variants taken from the literature, the GRCh38 variant in place of an ID"
+Table_S7_clinvar_alleles.csv,clinvar_vcv,Versioned ClinVar variation accession in the full KCNQ4 gene search
+Table_S7_clinvar_alleles.csv,clinvar_title,"Name of the ClinVar record: MANE Select transcript, coding change and protein change (HGVS)"
+Table_S7_clinvar_alleles.csv,clinvar_spdi,"Canonical ClinVar SPDI on GRCh38, including reference accession, zero-based interbase position, deleted sequence and inserted sequence"
+Table_S7_clinvar_alleles.csv,clinvar_allele_type,Allele type from ClinVar ESummary
+Table_S7_clinvar_alleles.csv,clinvar_primary_snv,"True for a single nucleotide variant independently matched by chromosome, position, reference and alternate allele on GRCh38 and by the MANE Select protein change"
+Table_S7_clinvar_alleles.csv,clinvar_classification,Germline classification in ClinVar on the retrieval date
+Table_S7_clinvar_alleles.csv,clinvar_review_status,Review status of that classification in ClinVar
+Table_S7_clinvar_alleles.csv,clinvar_conditions,"Every condition named in the ClinVar record, separated by vertical bars"
+Table_S7_clinvar_alleles.csv,clinvar_allele_plp,"True for an aggregate pathogenic, likely pathogenic or pathogenic/likely pathogenic germline classification of this nucleotide allele"
+Table_S7_clinvar_alleles.csv,clinvar_allele_in_panel,True if this exact Variation ID was included in the separate historical six-gene clinical panel
+Table_S7_clinvar_alleles.csv,clinvar_retrieved,Date the ClinVar record was retrieved
+Table_S7_clinvar_alleles.csv,position,Residue number
+Table_S7_clinvar_alleles.csv,assay_class,"Functional class from the source study: current_reduced, current_enhanced, gating_right, gating_left or normal"
+Table_S7_clinvar_alleles.csv,current,"Current at +40 mV relative to wild type, variant expressed alone"
+Table_S7_clinvar_alleles.csv,co_current,Current relative to wild type when the variant is co-expressed with wild type; measured for altered variants only
+Table_S7_clinvar_alleles.csv,dv,"Shift in half activation voltage against wild type in mV, variant expressed alone; empty when no activation curve was fitted"
+Table_S8_controls.csv,control_analysis,"Exploratory analysis. The eligibility restriction, matching rule or perturbation is described in control_note"
+Table_S8_controls.csv,control_contrast,"First class versus reference, or difference between the specified pair of contrasts. See the component rows for sample sizes"
+Table_S8_controls.csv,control_score,"Predictor or LoGoFunc score. LoGoFunc alone denotes 1 minus P(neutral). The direction scores are margin = P(GoF) minus P(LoF), neutral = P(neutral), conditional = P(GoF) divided by the sum of P(GoF) and P(LoF), and gof = P(GoF). Suffix minus_neutral denotes a paired difference from the neutral ranking"
+Table_S8_controls.csv,estimand,"AUROC, concordance for eligible magnitude pairs or paired difference. Ties receive half credit"
+Table_S8_controls.csv,estimate,Point estimate for control_score in the specified contrast
+Table_S8_controls.csv,lo,Lower bound of the 95% interval from resampling residues
+Table_S8_controls.csv,hi,Upper bound of the 95% interval from resampling residues
+Table_S8_controls.csv,n_pos,Number scored in the first class under this restriction. See component rows for paired differences
+Table_S8_controls.csv,n_neg,Number scored in the comparator class under this restriction. See component rows for paired differences
+Table_S8_controls.csv,n_sites,Residues represented in the comparison. Counts for a difference between separate sets are in the component rows
+Table_S8_controls.csv,n_pairs,Eligible pairs of scored substitutions before weighting. Pairs may share variants. For differences between sets of pairs see the component rows
+Table_S8_controls.csv,n_within_site_pairs,Eligible pairs in which both substitutions occur at the same position. For differences between sets of pairs see the component rows
+Table_S8_controls.csv,n_boot,"Number of residue bootstrap draws with a defined estimate out of 5,000"
+Table_S8_controls.csv,control_note,"Selection rule, weighting or order of subtraction for this exploratory check"
+Table_S9a_kcnq1.csv,q1_mutation,KCNQ1 amino acid substitution on P51787
+Table_S9a_kcnq1.csv,q1_position,"KCNQ1 residue, numbered from 1"
+Table_S9a_kcnq1.csv,q1_function_score,Variant only function score from cell fitness selection in Harvey et al.
+Table_S9a_kcnq1.csv,q1_function_score_sem,Published standard error of function score
+Table_S9a_kcnq1.csv,q1_peakCurrent_lit,"Peak current from the literature collated by Harvey et al., heterogeneous protocols"
+Table_S9a_kcnq1.csv,q1_alphamissense,AlphaMissense as distributed with the KCNQ1 map
+Table_S9a_kcnq1.csv,q1_am_db,AlphaMissense from dbNSFP 5.3.1a
+Table_S9a_kcnq1.csv,q1_esm1b_neg_llr,Negative of the ESM-1b log likelihood ratio
+Table_S9a_kcnq1.csv,q1_revel,REVEL score
+Table_S9a_kcnq1.csv,q1_mutpred2,MutPred2 score
+Table_S9a_kcnq1.csv,q1_primateai,PrimateAI score
+Table_S9a_kcnq1.csv,q1_cadd_phred,CADD PHRED score
+Table_S9a_kcnq1.csv,q1_neutral,LoGoFunc neutral probability
+Table_S9a_kcnq1.csv,q1_gof,LoGoFunc GoF probability
+Table_S9a_kcnq1.csv,q1_lof,LoGoFunc LoF probability
+Table_S9a_kcnq1.csv,q1_snvs,Number of matching dbNSFP SNVs
+Table_S9a_kcnq1.csv,q1_snv_keys,"GRCh38 chromosome, 1-based position, reference and alternate allele separated by underscores. Vertical bars separate SNVs"
+Table_S9a_kcnq1.csv,q1_logofunc_path,One minus LoGoFunc neutral probability
+Table_S9a_kcnq1.csv,q1_margin,LoGoFunc GoF minus LoF probability
+Table_S9a_kcnq1.csv,q1_conditional,LoGoFunc GoF divided by GoF plus LoF probability
+Table_S9a_kcnq1.csv,q1_assay_class,"KCNQ1 function score class with cutoffs of 0.25, 0.580 and 1.391. Low and partial combined for low_normal and high_low"
+Table_S9a_kcnq1.csv,q1_strict_high,Function score minus two standard errors exceeds 1.391
+Table_S9b_kcnq1_auroc.csv,q1_set,snv for dbNSFP matched or all for extended coverage
+Table_S9b_kcnq1_auroc.csv,q1_comparison,"Pooled, pooled on eligible sites, within residue, or equal weight common sites. Strict comparisons restrict high scores by uncertainty"
+Table_S9b_kcnq1_auroc.csv,q1_contrast,Group order for AUROC or difference. Low combines low and partial except when partial is explicit
+Table_S9b_kcnq1_auroc.csv,q1_score,Detection score or specified direction score. LoGoFunc denotes one minus neutral probability. Difference from neutrality is paired
+Table_S9b_kcnq1_auroc.csv,q1_estimate,AUROC or paired difference in AUROCs
+Table_S9b_kcnq1_auroc.csv,lo,Lower bound of the 95% interval from resampling residues
+Table_S9b_kcnq1_auroc.csv,hi,Upper bound of the 95% interval from resampling residues
+Table_S9b_kcnq1_auroc.csv,n_boot,"Number of residue bootstrap draws with a defined estimate out of 5,000"
+Table_S9b_kcnq1_auroc.csv,n_sites,Residues represented in the comparison. Counts for a difference between separate sets are in the component rows
+Table_S9b_kcnq1_auroc.csv,n_pos,Number scored in the first class under this restriction. See component rows for paired differences
+Table_S9b_kcnq1_auroc.csv,n_neg,Number scored in the comparator class under this restriction. See component rows for paired differences

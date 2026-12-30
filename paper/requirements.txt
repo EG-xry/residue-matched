@@ -1,0 +1,9 @@
+# Environment used for the paper: Python 3.10.19. tabix (htslib 1.21) is needed only to fetch dbNSFP slices.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.2
+statsmodels==0.14.6
+matplotlib==3.10.7
+openpyxl==3.1.5
+biopython==1.85
+pytest>=7

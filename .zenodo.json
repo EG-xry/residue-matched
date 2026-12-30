@@ -1,0 +1,11 @@
+{
+  "title": "residue_matched: residue matched benchmarking of variant effect scores",
+  "description": "Python package and analysis code for the paper \"Residue matched benchmarking separates what missense variant predictors know about a position from what they know about a substitution\". The package compares each substitution with controls within its own residue and calculates what a score owes to position alone. The paper folder holds the scripts, results, tables and figures.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Gao, Zhou Quan Eric", "affiliation": "University of California, San Diego"},
+    {"name": "Shi, Linda"}
+  ],
+  "keywords": ["missense variants", "variant effect prediction", "benchmarking", "deep mutational scanning", "potassium channels"]
+}

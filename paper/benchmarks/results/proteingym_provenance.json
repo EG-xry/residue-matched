@@ -1,0 +1,16 @@
+{
+ "source": "ProteinGym v1.3, https://marks.hms.harvard.edu/proteingym/ProteinGym_v1.3/",
+ "files": [
+  "DMS_substitutions.csv",
+  "DMS_ProteinGym_substitutions.zip",
+  "zero_shot_substitutions_scores.zip"
+ ],
+ "model_types": "https://raw.githubusercontent.com/OATML-Markslab/ProteinGym/main/config.json",
+ "licence": "MIT",
+ "sha256": {
+  "DMS_substitutions.csv": "a8f498011532a74aa9fe556a50555a75e928c5837d19c06a87592ae04049b308",
+  "DMS_ProteinGym_substitutions.zip": "3a83766254ac9ac9984ec25cb73c6e010ea4418f5e35f143933e6b6e6473b921",
+  "zero_shot_substitutions_scores.zip": "3fd7cdb5e78f1d43cabfabfeb6578c252b63af23ba2ab44db0094dc3a42de36d",
+  "config.json": "7cd239d1e4c8b474f6ce2bd6574423b53ab48204f852f219e09a36f25d513608"
+ }
+}

@@ -1,0 +1,119 @@
+table,column,description
+Table_S14_substitution_matrix_baseline.csv,assay,"Assay and panel (KCNQ4, KCNH2, KCNQ1 matched to seven predictors, KCNQ1 extended)"
+Table_S14_substitution_matrix_baseline.csv,contrast,Altered class against its normal or reference class
+Table_S14_substitution_matrix_baseline.csv,score,"Predictor, or BLOSUM62 (negative matrix entry of the two amino acids), or Grantham distance"
+Table_S14_substitution_matrix_baseline.csv,within,"AUROC within residues, combined with van Elteren weights"
+Table_S14_substitution_matrix_baseline.csv,lo,Lower limit of the 95% residue bootstrap interval of within
+Table_S14_substitution_matrix_baseline.csv,hi,Upper limit of the 95% residue bootstrap interval of within
+Table_S14_substitution_matrix_baseline.csv,minus_blosum62,"within of this score minus within of BLOSUM62, on the substitutions this score covers"
+Table_S14_substitution_matrix_baseline.csv,d_lo,Lower limit of the 95% residue bootstrap interval of minus_blosum62
+Table_S14_substitution_matrix_baseline.csv,d_hi,Upper limit of the 95% residue bootstrap interval of minus_blosum62
+Table_S14_substitution_matrix_baseline.csv,pooled,AUROC across the protein
+Table_S14_substitution_matrix_baseline.csv,residues,Residues with both classes and a score
+Table_S14_substitution_matrix_baseline.csv,n_first,Altered substitutions at those residues
+Table_S14_substitution_matrix_baseline.csv,n_second,Normal or reference substitutions at those residues
+Table_S14_substitution_matrix_baseline.csv,pairs,Pairs of an altered and a normal substitution at the same residue
+Table_S15b_shuffle_power.csv,score,Predictor
+Table_S15b_shuffle_power.csv,class_,KCNQ4 class compared with normal: enhanced or reduced current
+Table_S15b_shuffle_power.csv,residues_with_both,Residues at which labels can move
+Table_S15b_shuffle_power.csv,observed_pooled,Observed AUROC across the protein
+Table_S15b_shuffle_power.csv,observed_within,Observed AUROC within residues
+Table_S15b_shuffle_power.csv,pooled_null,Central 95% range of the pooled AUROC over shuffles of labels within residues
+Table_S15b_shuffle_power.csv,within_null,Central 95% range of the AUROC within residues over the same shuffles
+Table_S15b_shuffle_power.csv,within_p_two_sided,Share of shuffles with an AUROC within residues at least as far from 0.5 as observed
+Table_S15b_shuffle_power.csv,pooled_attainable,Smallest and largest pooled AUROC attainable by any assignment of labels within residues
+Table_S15b_shuffle_power.csv,target_within,"Enhanced class only: AUROC within residues observed for reduced current, used as the alternative"
+Table_S15b_shuffle_power.csv,achieved_within,Mean AUROC within residues of the simulated label sets
+Table_S15b_shuffle_power.csv,pooled_statistic,Share of simulated label sets whose pooled AUROC exceeds the upper limit of pooled_null
+Table_S15b_shuffle_power.csv,within_statistic,Share of simulated label sets whose AUROC within residues exceeds the upper limit of within_null
+Table_S15_observed_minus_expected.csv,comparison,"Assay and altered class, against normal or reference"
+Table_S15_observed_minus_expected.csv,score,"Predictor, or BLOSUM62 (negative matrix entry of the two amino acids)"
+Table_S15_observed_minus_expected.csv,across,Observed AUROC across the protein
+Table_S15_observed_minus_expected.csv,expected_from_position,Exact expectation of across when labels are shuffled within residues
+Table_S15_observed_minus_expected.csv,difference,across minus expected_from_position
+Table_S15_observed_minus_expected.csv,difference_lower,Lower limit of the 95% residue bootstrap interval of difference
+Table_S15_observed_minus_expected.csv,difference_upper,Upper limit of the 95% residue bootstrap interval of difference
+Table_S15_observed_minus_expected.csv,within,AUROC within residues
+Table_S15_observed_minus_expected.csv,within_lower,Lower limit of the 95% residue bootstrap interval of within
+Table_S15_observed_minus_expected.csv,within_upper,Upper limit of the 95% residue bootstrap interval of within
+Table_S15_observed_minus_expected.csv,eligible_residues,Residues with both classes and a score
+Table_S17_proteingym_models.csv,model,Model key in ProteinGym; BLOSUM62 and Assay_residue_mean (mean measurement of the other substitutions at the residue) are added here
+Table_S17_proteingym_models.csv,assays,Assays with at least 20 eligible residues
+Table_S17_proteingym_models.csv,auc_all,"AUROC across the protein for low against reference substitutions; mean within protein, then within type of assay, then across types"
+Table_S17_proteingym_models.csv,auc_altered_fixed,"AUROC of low substitutions at eligible residues against every reference substitution, averaged in the same way"
+Table_S17_proteingym_models.csv,auc_eligible,"AUROC at eligible residues, pooled, averaged in the same way"
+Table_S17_proteingym_models.csv,auc_within,"AUROC within residues, averaged in the same way"
+Table_S17_proteingym_models.csv,auc_expected,"Expectation of auc_all when labels are shuffled within residues, averaged in the same way"
+Table_S17_proteingym_models.csv,rho_all,"Spearman correlation with the measurement across the protein, averaged in the same way"
+Table_S17_proteingym_models.csv,rho_residue_mean,Spearman correlation after each score is replaced by the mean of its residue
+Table_S17_proteingym_models.csv,rho_within,Mean Spearman correlation within residues with at least five substitutions
+Table_S17_proteingym_models.csv,icc,Share of the variance of the scores that lies between residues
+Table_S17_proteingym_models.csv,name,Model name used by ProteinGym
+Table_S17_proteingym_models.csv,model_type,Model type assigned by ProteinGym
+Table_S17_proteingym_models.csv,position_share,(auc_expected minus 0.5) divided by (auc_all minus 0.5)
+Table_S17_proteingym_models.csv,rank_auc_all,Rank among the 95 models by auc_all
+Table_S17_proteingym_models.csv,rank_auc_within,Rank among the 95 models by auc_within
+Table_S17_proteingym_models.csv,rank_rho_all,Rank among the 95 models by rho_all
+Table_S17_proteingym_models.csv,rank_rho_within,Rank among the 95 models by rho_within
+Table_S18_proteingym_models_vs_matrix.csv,model,Model key in ProteinGym
+Table_S18_proteingym_models_vs_matrix.csv,within_auc_minus_blosum62,auc_within of the model minus auc_within of BLOSUM62
+Table_S18_proteingym_models_vs_matrix.csv,auc_lower,Lower limit of the 95% interval from a bootstrap over proteins
+Table_S18_proteingym_models_vs_matrix.csv,auc_upper,Upper limit of that interval
+Table_S18_proteingym_models_vs_matrix.csv,within_rho_minus_blosum62,rho_within of the model minus rho_within of BLOSUM62
+Table_S18_proteingym_models_vs_matrix.csv,rho_lower,Lower limit of the 95% interval from a bootstrap over proteins
+Table_S18_proteingym_models_vs_matrix.csv,rho_upper,Upper limit of that interval
+Table_S18_proteingym_models_vs_matrix.csv,across_minus_expected,auc_all minus auc_expected
+Table_S18_proteingym_models_vs_matrix.csv,across_minus_expected_lower,Lower limit of the 95% interval from a bootstrap over proteins
+Table_S18_proteingym_models_vs_matrix.csv,across_minus_expected_upper,Upper limit of that interval
+Table_S19_proteingym_assays.csv,DMS_id,Assay identifier in ProteinGym
+Table_S19_proteingym_assays.csv,UniProt_ID,Protein
+Table_S19_proteingym_assays.csv,selection,Type of assay assigned by ProteinGym
+Table_S19_proteingym_assays.csv,binarization,Rule by which ProteinGym set the binary label (median or manual)
+Table_S19_proteingym_assays.csv,used,Single substitutions
+Table_S19_proteingym_assays.csv,residues,Residues with at least one substitution
+Table_S19_proteingym_assays.csv,low,Substitutions labelled unfit
+Table_S19_proteingym_assays.csv,reference,Substitutions labelled fit
+Table_S19_proteingym_assays.csv,eligible_residues,Residues with both labels
+Table_S19_proteingym_assays.csv,same_residue_pairs,Pairs of a low and a reference substitution at the same residue
+Table_S19_proteingym_assays.csv,same_residue_pair_share,same_residue_pairs divided by low times reference
+Table_S19_proteingym_assays.csv,VenusREM:auc_all,"VenusREM, AUROC across the protein"
+Table_S19_proteingym_assays.csv,VenusREM:auc_expected,"VenusREM, expectation from position alone"
+Table_S19_proteingym_assays.csv,VenusREM:auc_eligible,"VenusREM, AUROC at eligible residues, pooled"
+Table_S19_proteingym_assays.csv,VenusREM:auc_within,"VenusREM, AUROC within residues"
+Table_S19_proteingym_assays.csv,BLOSUM62:auc_all,"BLOSUM62, AUROC across the protein"
+Table_S19_proteingym_assays.csv,BLOSUM62:auc_expected,"BLOSUM62, expectation from position alone"
+Table_S19_proteingym_assays.csv,BLOSUM62:auc_eligible,"BLOSUM62, AUROC at eligible residues, pooled"
+Table_S19_proteingym_assays.csv,BLOSUM62:auc_within,"BLOSUM62, AUROC within residues"
+Table_S19_proteingym_assays.csv,best_within_model,Model with the highest AUROC within residues in this assay
+Table_S19_proteingym_assays.csv,best_within_auc,Its AUROC within residues
+Table_S19_proteingym_assays.csv,models_above_blosum_within,"Models, of 95, whose AUROC within residues exceeds that of BLOSUM62 in this assay"
+Table_S16_card11_glucokinase.csv,protein,CARD11 or Glucokinase
+Table_S16_card11_glucokinase.csv,class,"gain or loss (CARD11), high or low (glucokinase), each against the reference class"
+Table_S16_card11_glucokinase.csv,score,"Model key in ProteinGym, or BLOSUM62"
+Table_S16_card11_glucokinase.csv,across,AUROC across the protein
+Table_S16_card11_glucokinase.csv,across_lower,Lower limit of the 95% residue bootstrap interval of across
+Table_S16_card11_glucokinase.csv,across_upper,Upper limit of the 95% residue bootstrap interval of across
+Table_S16_card11_glucokinase.csv,altered_fixed,AUROC of the class at eligible residues against every reference substitution
+Table_S16_card11_glucokinase.csv,altered_fixed_lower,Lower limit of the 95% residue bootstrap interval of altered_fixed
+Table_S16_card11_glucokinase.csv,altered_fixed_upper,Upper limit of the 95% residue bootstrap interval of altered_fixed
+Table_S16_card11_glucokinase.csv,eligible,"AUROC at eligible residues, pooled"
+Table_S16_card11_glucokinase.csv,eligible_lower,Lower limit of the 95% residue bootstrap interval of eligible
+Table_S16_card11_glucokinase.csv,eligible_upper,Upper limit of the 95% residue bootstrap interval of eligible
+Table_S16_card11_glucokinase.csv,within,AUROC within residues
+Table_S16_card11_glucokinase.csv,within_lower,Lower limit of the 95% residue bootstrap interval of within
+Table_S16_card11_glucokinase.csv,within_upper,Upper limit of the 95% residue bootstrap interval of within
+Table_S16_card11_glucokinase.csv,expected,Expectation of across when labels are shuffled within residues
+Table_S16_card11_glucokinase.csv,expected_lower,Lower limit of the 95% residue bootstrap interval of expected
+Table_S16_card11_glucokinase.csv,expected_upper,Upper limit of the 95% residue bootstrap interval of expected
+Table_S16_card11_glucokinase.csv,control_swap,eligible minus altered_fixed
+Table_S16_card11_glucokinase.csv,control_swap_lower,Lower limit of the 95% residue bootstrap interval of control_swap
+Table_S16_card11_glucokinase.csv,control_swap_upper,Upper limit of the 95% residue bootstrap interval of control_swap
+Table_S16_card11_glucokinase.csv,within_minus_across,within minus across
+Table_S16_card11_glucokinase.csv,within_minus_across_lower,Lower limit of the 95% residue bootstrap interval of within_minus_across
+Table_S16_card11_glucokinase.csv,within_minus_across_upper,Upper limit of the 95% residue bootstrap interval of within_minus_across
+Table_S16_card11_glucokinase.csv,across_minus_expected,across minus expected
+Table_S16_card11_glucokinase.csv,across_minus_expected_lower,Lower limit of the 95% residue bootstrap interval of across_minus_expected
+Table_S16_card11_glucokinase.csv,across_minus_expected_upper,Upper limit of the 95% residue bootstrap interval of across_minus_expected
+Table_S16_card11_glucokinase.csv,within_minus_blosum62,within of this score minus within of BLOSUM62
+Table_S16_card11_glucokinase.csv,within_minus_blosum62_lower,Lower limit of the 95% residue bootstrap interval of within_minus_blosum62
+Table_S16_card11_glucokinase.csv,within_minus_blosum62_upper,Upper limit of the 95% residue bootstrap interval of within_minus_blosum62

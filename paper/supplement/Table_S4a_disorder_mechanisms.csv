@@ -1,0 +1,27 @@
+gene,clinvar_condition,mechanism,inheritance,basis,source_pubmed
+TRPV4,Metatropic dysplasia,GoF,dominant,increased channel activity,19232556
+TRPV4,"Spondylometaphyseal dysplasia, Kozlowski type",GoF,dominant,increased channel activity,19232556
+TRPV4,Brachyrachia (short spine dysplasia),GoF,dominant,increased channel activity,18587396
+TRPV4,"Spondyloepimetaphyseal dysplasia, Maroteaux type",GoF,dominant,allelic skeletal dysplasia,20503319; 19232556
+TRPV4,Parastremmatic dwarfism,GoF,dominant,allelic skeletal dysplasia,20503319; 19232556
+TRPV4,Charcot-Marie-Tooth disease axonal type 2C,GoF,dominant,increased channel activity; one report of reduced activity (20037588),20037586; 20037587
+TRPV4,Charcot-Marie-Tooth disease,GoF,dominant,taken as type 2C,20037586; 20037587
+TRPV4,TRPV4-Related Hereditary Motor And Sensory Neuropathy,GoF,dominant,taken as type 2C,20037586; 20037587
+TRPV4,Scapuloperoneal spinal muscular atrophy,GoF,dominant,increased channel activity; one report of reduced activity (20037588),20037587
+TRPV4,"Neuronopathy, distal hereditary motor, autosomal dominant 8",GoF,dominant,increased channel activity; one report of reduced activity (20037588),20037586
+TRPV4,"Avascular necrosis of femoral head, primary, 2",GoF,dominant,increased channel activity,27330106
+TRPV4,Familial digital arthropathy-brachydactyly,LoF,dominant,reduced channel activity,21964574
+TRPC6,Focal segmental glomerulosclerosis 2,GoF,dominant,increased channel activity,15879175; 15924139
+PIEZO2,Arthrogryposis- oculomotor limitation-electroretinal anomalies syndrome,GoF,dominant,slowed inactivation (distal arthrogryposis type 5),23487782
+PIEZO2,Gordon syndrome,GoF,dominant,allelic with distal arthrogryposis type 5,24726473
+PIEZO2,Marden-Walker syndrome,GoF,dominant,allelic with distal arthrogryposis type 5,24726473
+PIEZO2,"Arthrogryposis, distal, with impaired proprioception and touch",LoF,recessive,inactivating variants,27653382
+PIEZO2,Autosomal dominant and autosomal recessive PIEZO2-related disorders,both,dominant and recessive,names disorders of both mechanisms,24726473; 27653382
+PIEZO1,Dehydrated hereditary stomatocytosis with or without pseudohyperkalemia and/or perinatal edema,GoF,dominant,slowed inactivation,22529292; 23695678
+PIEZO1,Lymphatic malformation 6,LoF,recessive,reduced channel activity or abundance,26333996; 26387913
+KCNQ4,Autosomal dominant nonsyndromic hearing loss 2A,LoF,dominant,"reduced current, often dominant negative",10025409
+KCNQ4,Nonsyndromic genetic hearing loss,LoF,dominant,taken as hearing loss 2A,10025409
+KCNQ4,Rare genetic deafness,LoF,dominant,taken as hearing loss 2A,10025409
+PKD2,Polycystic kidney disease 2,LoF,dominant,inactivation of the gene,8650545; 9568711
+PKD2,Autosomal dominant polycystic kidney disease,LoF,dominant,inactivation of the gene,8650545; 9568711
+PKD2,"Polycystic kidney disease, adult type",LoF,dominant,inactivation of the gene,8650545; 9568711

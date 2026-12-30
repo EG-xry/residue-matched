@@ -1,0 +1,5 @@
+panel_rule,n,n_gof,n_lof,mixed_lof,mixed_lof_correct,logofunc_correct,gene_majority_correct,panel_note
+historical,101,62,39,9,0,87,92,"Original panel, one row per allele"
+disorder_only,102,63,39,9,0,88,93,"Apply the disorder rule uniformly, including TRPC6 R895L as GoF"
+omit_disputed,99,61,38,8,0,86,91,Withhold TRPC6 R895L and R895C plus TRPV4 R271P
+unique_protein,100,61,39,9,0,86,91,Average probabilities by protein substitution in the original panel before calling the class

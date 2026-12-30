@@ -1,0 +1,76 @@
+{
+ "assay_variants": 4085,
+ "assay_class_counts": {
+  "normal": 2898,
+  "current_reduced": 915,
+  "gating_right": 153,
+  "gating_left": 76,
+  "current_enhanced": 43
+ },
+ "synonymous_controls": 29,
+ "with_foldx_sub": 4085,
+ "dms_score_equals_minus_current_maxabsdiff": 4.998190888409748e-05,
+ "with_alphamissense": 4085,
+ "dbnsfp_rows_on_canonical_transcript": 4486,
+ "dbnsfp_rows_with_logofunc": 4486,
+ "protein_variants_from_more_than_one_snv": 339,
+ "with_revel": 4079,
+ "with_mutpred2": 4079,
+ "with_esm1b_llr": 4079,
+ "with_primateai": 4079,
+ "with_cadd_phred": 4079,
+ "with_logofunc_gof": 4079,
+ "alphamissense_two_sources_n": 4079,
+ "alphamissense_two_sources_maxabsdiff": 1.1102230246251565e-16,
+ "segment_bounds": {
+  "S1": [
+   97,
+   118
+  ],
+  "S2": [
+   130,
+   152
+  ],
+  "S3": [
+   169,
+   191
+  ],
+  "S4": [
+   203,
+   223
+  ],
+  "S5": [
+   236,
+   258
+  ],
+  "pore_helix": [
+   271,
+   292
+  ],
+  "S6": [
+   294,
+   322
+  ]
+ },
+ "clinvar": {
+  "query": "KCNQ4[gene]",
+  "retrieved": "2026-12-12",
+  "all_records": 593,
+  "missense_records": 317,
+  "snv_records": 315,
+  "snv_substitutions": 314,
+  "snv_without_germline_classification": 2,
+  "snv_plp_records": 32,
+  "snv_any_plp": 32,
+  "snv_all_alleles_plp": 31,
+  "any_allele_substitutions": 315,
+  "multi_snv_substitutions": [
+   "G277R"
+  ],
+  "non_snv_only_substitutions": [
+   "A18S"
+  ]
+ },
+ "panel_kcnq4_primary": 17,
+ "panel_kcnq4_assayed": 17
+}

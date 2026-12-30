@@ -1,0 +1,3231 @@
+{
+  "seed": 9132,
+  "n_boot": 5000,
+  "n_sites": 695,
+  "n_scored_logofunc": 4079,
+  "rescue": {
+    "impaired": 516,
+    "above_threshold": 399,
+    "shifted": 27,
+    "left": 10,
+    "right": 17
+  },
+  "direction_pooled": {
+    "enhanced_vs_reduced": {
+      "margin": {
+        "estimate": 0.5795297725530284,
+        "lo": 0.4945133987874153,
+        "hi": 0.671498654516468,
+        "n_pos": 43,
+        "n_neg": 910,
+        "n_sites": 368,
+        "n_pairs": 39130,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "neutral": {
+        "estimate": 0.7153079478660874,
+        "lo": 0.6474585718653626,
+        "hi": 0.7802689140231814,
+        "n_pos": 43,
+        "n_neg": 910,
+        "n_sites": 368,
+        "n_pairs": 39130,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "conditional": {
+        "estimate": 0.5053156146179402,
+        "lo": 0.4010923396617117,
+        "hi": 0.6160548751229198,
+        "n_pos": 43,
+        "n_neg": 910,
+        "n_sites": 368,
+        "n_pairs": 39130,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "gof": {
+        "estimate": 0.48121645796064405,
+        "lo": 0.35993899415738456,
+        "hi": 0.6030456848305753,
+        "n_pos": 43,
+        "n_neg": 910,
+        "n_sites": 368,
+        "n_pairs": 39130,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "margin_minus_neutral": {
+        "estimate": -0.13577817531305902,
+        "lo": -0.22343469422712267,
+        "hi": -0.040538067190068174,
+        "n_pos": 43,
+        "n_neg": 910,
+        "n_sites": 368,
+        "n_pairs": 39130,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "conditional_minus_neutral": {
+        "estimate": -0.20999233324814726,
+        "lo": -0.3400581768183993,
+        "hi": -0.07963615402355897,
+        "n_pos": 43,
+        "n_neg": 910,
+        "n_sites": 368,
+        "n_pairs": 39130,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      }
+    },
+    "enhanced_vs_partial": {
+      "margin": {
+        "estimate": 0.41525963682701494,
+        "lo": 0.3119417036840326,
+        "hi": 0.5300909717526179,
+        "n_pos": 43,
+        "n_neg": 146,
+        "n_sites": 140,
+        "n_pairs": 6278,
+        "n_within_site_pairs": 10,
+        "n_boot": 5000
+      },
+      "neutral": {
+        "estimate": 0.5156100669002867,
+        "lo": 0.42038099720920297,
+        "hi": 0.612065885705057,
+        "n_pos": 43,
+        "n_neg": 146,
+        "n_sites": 140,
+        "n_pairs": 6278,
+        "n_within_site_pairs": 10,
+        "n_boot": 5000
+      },
+      "conditional": {
+        "estimate": 0.40283529786556227,
+        "lo": 0.29655109376372696,
+        "hi": 0.5244614795043306,
+        "n_pos": 43,
+        "n_neg": 146,
+        "n_sites": 140,
+        "n_pairs": 6278,
+        "n_within_site_pairs": 10,
+        "n_boot": 5000
+      },
+      "gof": {
+        "estimate": 0.5007964319847085,
+        "lo": 0.3900731475385853,
+        "hi": 0.6150765775294236,
+        "n_pos": 43,
+        "n_neg": 146,
+        "n_sites": 140,
+        "n_pairs": 6278,
+        "n_within_site_pairs": 10,
+        "n_boot": 5000
+      },
+      "margin_minus_neutral": {
+        "estimate": -0.10035043007327171,
+        "lo": -0.20889520006203477,
+        "hi": 0.013601573881274373,
+        "n_pos": 43,
+        "n_neg": 146,
+        "n_sites": 140,
+        "n_pairs": 6278,
+        "n_within_site_pairs": 10,
+        "n_boot": 5000
+      },
+      "conditional_minus_neutral": {
+        "estimate": -0.11277476903472439,
+        "lo": -0.2506595391395741,
+        "hi": 0.025746298977081222,
+        "n_pos": 43,
+        "n_neg": 146,
+        "n_sites": 140,
+        "n_pairs": 6278,
+        "n_within_site_pairs": 10,
+        "n_boot": 5000
+      }
+    },
+    "left_vs_right": {
+      "margin": {
+        "estimate": 0.7255761953904368,
+        "lo": 0.6482068452380952,
+        "hi": 0.7973503402639575,
+        "n_pos": 76,
+        "n_neg": 153,
+        "n_sites": 151,
+        "n_pairs": 11628,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "neutral": {
+        "estimate": 0.7094083247334021,
+        "lo": 0.6326112046609579,
+        "hi": 0.7826629476202264,
+        "n_pos": 76,
+        "n_neg": 153,
+        "n_sites": 151,
+        "n_pairs": 11628,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "conditional": {
+        "estimate": 0.7147402820777434,
+        "lo": 0.6368661525225549,
+        "hi": 0.789611556784039,
+        "n_pos": 76,
+        "n_neg": 153,
+        "n_sites": 151,
+        "n_pairs": 11628,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "gof": {
+        "estimate": 0.5257137942896457,
+        "lo": 0.4263925840304886,
+        "hi": 0.6247741026469064,
+        "n_pos": 76,
+        "n_neg": 153,
+        "n_sites": 151,
+        "n_pairs": 11628,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "margin_minus_neutral": {
+        "estimate": 0.016167870657034733,
+        "lo": -0.043038233387566176,
+        "hi": 0.07713199323306855,
+        "n_pos": 76,
+        "n_neg": 153,
+        "n_sites": 151,
+        "n_pairs": 11628,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "conditional_minus_neutral": {
+        "estimate": 0.0053319573443413315,
+        "lo": -0.058804459067942724,
+        "hi": 0.06810646325459317,
+        "n_pos": 76,
+        "n_neg": 153,
+        "n_sites": 151,
+        "n_pairs": 11628,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      }
+    }
+  },
+  "direction_within": {
+    "enhanced_vs_reduced": {
+      "margin": {
+        "estimate": 0.7151639344262295,
+        "lo": 0.54,
+        "hi": 0.8684210526315789,
+        "n_pos": 21,
+        "n_neg": 31,
+        "n_sites": 18,
+        "n_pairs": 34,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "neutral": {
+        "estimate": 0.7459016393442625,
+        "lo": 0.538404255319149,
+        "hi": 0.9148977244721926,
+        "n_pos": 21,
+        "n_neg": 31,
+        "n_sites": 18,
+        "n_pairs": 34,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "conditional": {
+        "estimate": 0.6741803278688525,
+        "lo": 0.46471917605216356,
+        "hi": 0.8547793012207588,
+        "n_pos": 21,
+        "n_neg": 31,
+        "n_sites": 18,
+        "n_pairs": 34,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "gof": {
+        "estimate": 0.6598360655737705,
+        "lo": 0.44547130068457086,
+        "hi": 0.8540994368241024,
+        "n_pos": 21,
+        "n_neg": 31,
+        "n_sites": 18,
+        "n_pairs": 34,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "margin_minus_neutral": {
+        "estimate": -0.03073770491803296,
+        "lo": -0.19313719525684683,
+        "hi": 0.13109846244825527,
+        "n_pos": 21,
+        "n_neg": 31,
+        "n_sites": 18,
+        "n_pairs": 34,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      },
+      "conditional_minus_neutral": {
+        "estimate": -0.07172131147540994,
+        "lo": -0.28738395225464186,
+        "hi": 0.11904761904761896,
+        "n_pos": 21,
+        "n_neg": 31,
+        "n_sites": 18,
+        "n_pairs": 34,
+        "n_within_site_pairs": 34,
+        "n_boot": 5000
+      }
+    },
+    "enhanced_vs_partial": {
+      "margin": {
+        "estimate": 0.5481927710843374,
+        "lo": 0.13636363636363638,
+        "hi": 0.8809523809523809,
+        "n_pos": 8,
+        "n_neg": 9,
+        "n_sites": 7,
+        "n_pairs": 10,
+        "n_within_site_pairs": 10,
+        "n_boot": 4996
+      },
+      "neutral": {
+        "estimate": 0.6987951807228916,
+        "lo": 0.26666666666666666,
+        "hi": 1.0,
+        "n_pos": 8,
+        "n_neg": 9,
+        "n_sites": 7,
+        "n_pairs": 10,
+        "n_within_site_pairs": 10,
+        "n_boot": 4996
+      },
+      "conditional": {
+        "estimate": 0.6686746987951807,
+        "lo": 0.2894736842105262,
+        "hi": 1.0,
+        "n_pos": 8,
+        "n_neg": 9,
+        "n_sites": 7,
+        "n_pairs": 10,
+        "n_within_site_pairs": 10,
+        "n_boot": 4996
+      },
+      "gof": {
+        "estimate": 0.7590361445783131,
+        "lo": 0.3580840455840456,
+        "hi": 1.0,
+        "n_pos": 8,
+        "n_neg": 9,
+        "n_sites": 7,
+        "n_pairs": 10,
+        "n_within_site_pairs": 10,
+        "n_boot": 4996
+      },
+      "margin_minus_neutral": {
+        "estimate": -0.1506024096385542,
+        "lo": -0.6129201680672269,
+        "hi": 0.21428571428571425,
+        "n_pos": 8,
+        "n_neg": 9,
+        "n_sites": 7,
+        "n_pairs": 10,
+        "n_within_site_pairs": 10,
+        "n_boot": 4996
+      },
+      "conditional_minus_neutral": {
+        "estimate": -0.030120481927710885,
+        "lo": -0.40102040816326534,
+        "hi": 0.25,
+        "n_pos": 8,
+        "n_neg": 9,
+        "n_sites": 7,
+        "n_pairs": 10,
+        "n_within_site_pairs": 10,
+        "n_boot": 4996
+      }
+    },
+    "left_vs_right": {
+      "margin": {
+        "estimate": 0.7884615384615385,
+        "lo": 0.5294117647058824,
+        "hi": 1.0,
+        "n_pos": 11,
+        "n_neg": 15,
+        "n_sites": 10,
+        "n_pairs": 16,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "neutral": {
+        "estimate": 0.7884615384615384,
+        "lo": 0.5249702380952381,
+        "hi": 1.0,
+        "n_pos": 11,
+        "n_neg": 15,
+        "n_sites": 10,
+        "n_pairs": 16,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "conditional": {
+        "estimate": 0.5384615384615385,
+        "lo": 0.23076923076923078,
+        "hi": 0.8064826302729524,
+        "n_pos": 11,
+        "n_neg": 15,
+        "n_sites": 10,
+        "n_pairs": 16,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "gof": {
+        "estimate": 0.5576923076923078,
+        "lo": 0.22409003831417626,
+        "hi": 0.8548387096774194,
+        "n_pos": 11,
+        "n_neg": 15,
+        "n_sites": 10,
+        "n_pairs": 16,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "margin_minus_neutral": {
+        "estimate": 1.1102230246251565e-16,
+        "lo": -0.2895285087719298,
+        "hi": 0.2778186274509798,
+        "n_pos": 11,
+        "n_neg": 15,
+        "n_sites": 10,
+        "n_pairs": 16,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      },
+      "conditional_minus_neutral": {
+        "estimate": -0.2499999999999999,
+        "lo": -0.5781455592105263,
+        "hi": 0.052655075187969524,
+        "n_pos": 11,
+        "n_neg": 15,
+        "n_sites": 10,
+        "n_pairs": 16,
+        "n_within_site_pairs": 16,
+        "n_boot": 5000
+      }
+    }
+  },
+  "fold_ratio_1.10": {
+    "enhanced_vs_partial": {
+      "AlphaMissense": {
+        "estimate": 0.5905448717948718,
+        "lo": 0.4852904775771695,
+        "hi": 0.6878614854465233,
+        "n_pos": 39,
+        "n_neg": 142,
+        "n_sites": 134,
+        "n_pairs": 1248,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5642915642915642,
+        "lo": 0.45175084889643463,
+        "hi": 0.6805397863081596,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.5114660114660114,
+        "lo": 0.40218778895156726,
+        "hi": 0.6261999296022525,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.6314496314496314,
+        "lo": 0.4863522514587691,
+        "hi": 0.7493454763370864,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.6158886158886159,
+        "lo": 0.46722359171003375,
+        "hi": 0.7382904527230424,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6003276003276004,
+        "lo": 0.4527916591928251,
+        "hi": 0.7482530424541528,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.5126945126945127,
+        "lo": 0.4004132675355442,
+        "hi": 0.618365898599279,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "margin": {
+        "estimate": 0.3906633906633907,
+        "lo": 0.2779957475240554,
+        "hi": 0.5192101620459632,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "neutral": {
+        "estimate": 0.4873054873054873,
+        "lo": 0.38163410140072096,
+        "hi": 0.5995867324644558,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "conditional": {
+        "estimate": 0.38738738738738737,
+        "lo": 0.27240725013409617,
+        "hi": 0.5190475530017832,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "gof": {
+        "estimate": 0.506961506961507,
+        "lo": 0.3820187154615423,
+        "hi": 0.6350707149059899,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "margin_minus_neutral": {
+        "estimate": -0.09664209664209661,
+        "lo": -0.22429773950704818,
+        "hi": 0.03697091215728086,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      },
+      "conditional_minus_neutral": {
+        "estimate": -0.09991809991809991,
+        "lo": -0.25095302906572303,
+        "hi": 0.05331259548038629,
+        "n_pos": 39,
+        "n_neg": 139,
+        "n_sites": 133,
+        "n_pairs": 1221,
+        "n_within_site_pairs": 4,
+        "n_boot": 5000
+      }
+    }
+  },
+  "fold_ratio_1.20": {
+    "enhanced_vs_partial": {
+      "AlphaMissense": {
+        "estimate": 0.5897009966777409,
+        "lo": 0.4944170249564746,
+        "hi": 0.6777541857994865,
+        "n_pos": 41,
+        "n_neg": 149,
+        "n_sites": 140,
+        "n_pairs": 2408,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5562632696390658,
+        "lo": 0.4531924078897182,
+        "hi": 0.660495021133319,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.5004246284501062,
+        "lo": 0.40114623392877463,
+        "hi": 0.6058054542008243,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.5898089171974522,
+        "lo": 0.44365686748544075,
+        "hi": 0.7097229552533866,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.5872611464968153,
+        "lo": 0.44864042587736636,
+        "hi": 0.7077954207405218,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6033970276008492,
+        "lo": 0.4654299789883451,
+        "hi": 0.7397717998657475,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.5010615711252654,
+        "lo": 0.3986741124061665,
+        "hi": 0.599093292748186,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "margin": {
+        "estimate": 0.3991507430997877,
+        "lo": 0.28898790605867986,
+        "hi": 0.5209330517670588,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "neutral": {
+        "estimate": 0.4989384288747346,
+        "lo": 0.400906707251814,
+        "hi": 0.6013258875938335,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "conditional": {
+        "estimate": 0.39447983014862,
+        "lo": 0.2819066957426961,
+        "hi": 0.5187043942159201,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "gof": {
+        "estimate": 0.5006369426751592,
+        "lo": 0.38564284434951046,
+        "hi": 0.6174871204687139,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "margin_minus_neutral": {
+        "estimate": -0.0997876857749469,
+        "lo": -0.22019297758086234,
+        "hi": 0.025552975701347597,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      },
+      "conditional_minus_neutral": {
+        "estimate": -0.10445859872611463,
+        "lo": -0.2467257095602912,
+        "hi": 0.03688821506618039,
+        "n_pos": 41,
+        "n_neg": 146,
+        "n_sites": 139,
+        "n_pairs": 2355,
+        "n_within_site_pairs": 7,
+        "n_boot": 5000
+      }
+    }
+  },
+  "all": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.8452942687017511,
+        "lo": 0.7940217198783622,
+        "hi": 0.8863927043773334,
+        "n_pos": 43,
+        "n_neg": 2898,
+        "n_sites": 646,
+        "n_pairs": 124614,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.7730852285042266,
+        "lo": 0.7129608451673095,
+        "hi": 0.8257834412908996,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.7655674274108741,
+        "lo": 0.7123636660469258,
+        "hi": 0.8190703169595215,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.7781465991282079,
+        "lo": 0.692221234718547,
+        "hi": 0.8488341787379308,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.7683489736776618,
+        "lo": 0.6791480518000911,
+        "hi": 0.844760201531185,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.740413097751483,
+        "lo": 0.6354280432135015,
+        "hi": 0.8370291193286148,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.7914442366200801,
+        "lo": 0.7332482480464135,
+        "hi": 0.8413797709614055,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.8480927113856551,
+        "lo": 0.8282768981287505,
+        "hi": 0.8670880918695586,
+        "n_pos": 915,
+        "n_neg": 2898,
+        "n_sites": 693,
+        "n_pairs": 2651670,
+        "n_within_site_pairs": 1714,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.8211450268750924,
+        "lo": 0.8006763416641379,
+        "hi": 0.8402482549066714,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.8419968364393631,
+        "lo": 0.8231351109018255,
+        "hi": 0.8605181429652891,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.8052060297314009,
+        "lo": 0.7841807292597501,
+        "hi": 0.8257206124953341,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.8339115492722673,
+        "lo": 0.8137808457532937,
+        "hi": 0.8533794590783017,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.7068574159702914,
+        "lo": 0.6769260535798339,
+        "hi": 0.7373722849919022,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.8587181889563664,
+        "lo": 0.8400254092724309,
+        "hi": 0.8765767710024395,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      }
+    },
+    "reduced_minus_enhanced": {
+      "AlphaMissense": {
+        "estimate": 0.0027984426839040566,
+        "lo": -0.0403579293724601,
+        "hi": 0.055536095051046945,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.048059798370865825,
+        "lo": -0.006415662165226593,
+        "hi": 0.109315589226096,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.07642940902848894,
+        "lo": 0.02321151579424962,
+        "hi": 0.13171792112551087,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.027059430603192935,
+        "lo": -0.04327425037105126,
+        "hi": 0.1147617978671768,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.06556257559460554,
+        "lo": -0.012819149954426201,
+        "hi": 0.1560405613575477,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": -0.033555681781191615,
+        "lo": -0.13249150156990427,
+        "hi": 0.07521729354221107,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.0672739523362863,
+        "lo": 0.017004330738145217,
+        "hi": 0.12635468874442202,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    }
+  },
+  "eligible_cases": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.8299270432810806,
+        "lo": 0.776344649261055,
+        "hi": 0.8777624114919911,
+        "n_pos": 35,
+        "n_neg": 2898,
+        "n_sites": 642,
+        "n_pairs": 101430,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.7629468908723309,
+        "lo": 0.6894310303280814,
+        "hi": 0.825248536337111,
+        "n_pos": 35,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 101395,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.7652990778637999,
+        "lo": 0.7015186509432842,
+        "hi": 0.8286326658063721,
+        "n_pos": 35,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 101395,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.7681246609793382,
+        "lo": 0.690677977198747,
+        "hi": 0.8349449352380792,
+        "n_pos": 35,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 101395,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.7348291335864688,
+        "lo": 0.6504605314993828,
+        "hi": 0.8183627805891717,
+        "n_pos": 35,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 101395,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.7697322353173233,
+        "lo": 0.6431377073854093,
+        "hi": 0.866342821037848,
+        "n_pos": 35,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 101395,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.7703732925686672,
+        "lo": 0.7109425025442915,
+        "hi": 0.8271259653088457,
+        "n_pos": 35,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 101395,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.8179146010219006,
+        "lo": 0.7942732672705448,
+        "hi": 0.8410155972028149,
+        "n_pos": 654,
+        "n_neg": 2898,
+        "n_sites": 642,
+        "n_pairs": 1895292,
+        "n_within_site_pairs": 1714,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.7977489066049412,
+        "lo": 0.7735368528923882,
+        "hi": 0.8208745627670562,
+        "n_pos": 649,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 1880153,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.8121426820051347,
+        "lo": 0.7898430587149861,
+        "hi": 0.8342083950504612,
+        "n_pos": 649,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 1880153,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.7747728509328763,
+        "lo": 0.751076608211719,
+        "hi": 0.7976989777172846,
+        "n_pos": 649,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 1880153,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.8074513084839372,
+        "lo": 0.7855348955280311,
+        "hi": 0.8295185098533436,
+        "n_pos": 649,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 1880153,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6737196387740785,
+        "lo": 0.6425445510367597,
+        "hi": 0.7042618644744858,
+        "n_pos": 649,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 1880153,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.827200233172513,
+        "lo": 0.8048847825530588,
+        "hi": 0.8489142729899382,
+        "n_pos": 649,
+        "n_neg": 2897,
+        "n_sites": 641,
+        "n_pairs": 1880153,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      }
+    }
+  },
+  "eligible_pool": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.5106732348111659,
+        "lo": 0.40338502633865536,
+        "hi": 0.6136115922251962,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 3045,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5244663382594417,
+        "lo": 0.42988608146571095,
+        "hi": 0.6089683748719075,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 3045,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.5187192118226601,
+        "lo": 0.4351417465544976,
+        "hi": 0.5920462362160053,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 3045,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.46584564860426936,
+        "lo": 0.35262635226504396,
+        "hi": 0.5701066300675675,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 3045,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.4719211822660099,
+        "lo": 0.3714412978244561,
+        "hi": 0.5683811802232854,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 3045,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5389162561576355,
+        "lo": 0.45908765744797375,
+        "hi": 0.6139965151567655,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 3045,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.47257799671592776,
+        "lo": 0.380677716151292,
+        "hi": 0.5598735438651645,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 3045,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.7509162236491361,
+        "lo": 0.7256507484186385,
+        "hi": 0.7749443514926566,
+        "n_pos": 654,
+        "n_neg": 1013,
+        "n_sites": 305,
+        "n_pairs": 662502,
+        "n_within_site_pairs": 1714,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.7297712503882531,
+        "lo": 0.7043301543741263,
+        "hi": 0.7538901968645647,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 656788,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.7375652417522853,
+        "lo": 0.7142398665540401,
+        "hi": 0.7602741943362167,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 656788,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.6917087401109643,
+        "lo": 0.6647963688141916,
+        "hi": 0.7176844892990656,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 656788,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.7293662490788504,
+        "lo": 0.7047680766045837,
+        "hi": 0.7526542146259371,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 656788,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6145209717595328,
+        "lo": 0.5850527036810504,
+        "hi": 0.6445087893414408,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 656788,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.7479414971040884,
+        "lo": 0.7244436310241618,
+        "hi": 0.7696179433276373,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 656788,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      }
+    },
+    "reduced_minus_enhanced": {
+      "AlphaMissense": {
+        "estimate": 0.24024298883797024,
+        "lo": 0.1357787331246964,
+        "hi": 0.3512376747675626,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.2053049121288114,
+        "lo": 0.11768212989027635,
+        "hi": 0.30105889779543216,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.2188460299296252,
+        "lo": 0.1433676923689323,
+        "hi": 0.3043961221305252,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.22586309150669492,
+        "lo": 0.11731194242940132,
+        "hi": 0.34033539183096395,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.2574450668128405,
+        "lo": 0.15857284855003345,
+        "hi": 0.35962324598886497,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.0756047156018973,
+        "lo": -0.0033903952765473233,
+        "hi": 0.1614181903802902,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.27536350038816065,
+        "lo": 0.1836679600737606,
+        "hi": 0.36975792093762494,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    }
+  },
+  "same_site": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.4229108458216917,
+        "lo": 0.30321144285892915,
+        "hi": 0.544677372169453,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 111,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5048260096520193,
+        "lo": 0.3732314408311647,
+        "hi": 0.6350000031704061,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 111,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.4573914147828296,
+        "lo": 0.31953300372479093,
+        "hi": 0.6023430420509281,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 111,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.43303911607823214,
+        "lo": 0.296963760383018,
+        "hi": 0.5669441688693404,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 111,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.4395478790957582,
+        "lo": 0.30353235046069116,
+        "hi": 0.5745975881292656,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 111,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5180340360680722,
+        "lo": 0.38326131095716154,
+        "hi": 0.6473380739506177,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 111,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.397002794005588,
+        "lo": 0.2867874227750006,
+        "hi": 0.5176363851312407,
+        "n_pos": 35,
+        "n_neg": 87,
+        "n_sites": 27,
+        "n_pairs": 111,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.7171320228071948,
+        "lo": 0.6828157037172069,
+        "hi": 0.7496762266820746,
+        "n_pos": 654,
+        "n_neg": 1013,
+        "n_sites": 305,
+        "n_pairs": 1714,
+        "n_within_site_pairs": 1714,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.6949812637529579,
+        "lo": 0.6585992601724694,
+        "hi": 0.7309051711654159,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 1709,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.7185834108255919,
+        "lo": 0.6833392856856415,
+        "hi": 0.7523353799225685,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 1709,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.6619902774069403,
+        "lo": 0.6264572674278466,
+        "hi": 0.6963308339981583,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 1709,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.7127047406848168,
+        "lo": 0.679190486530308,
+        "hi": 0.7465410330626203,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 1709,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6176056273190135,
+        "lo": 0.5807194375934182,
+        "hi": 0.6548174946882706,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 1709,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.7127369651883293,
+        "lo": 0.6788872012731629,
+        "hi": 0.7459569625647375,
+        "n_pos": 649,
+        "n_neg": 1012,
+        "n_sites": 304,
+        "n_pairs": 1709,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      }
+    },
+    "reduced_minus_enhanced": {
+      "AlphaMissense": {
+        "estimate": 0.2942211769855031,
+        "lo": 0.16993502369355268,
+        "hi": 0.4145304251770104,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.1901552541009386,
+        "lo": 0.05655087928731292,
+        "hi": 0.32586049612706225,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.2611919960427623,
+        "lo": 0.11275158882280036,
+        "hi": 0.40499507447648847,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.22895116132870813,
+        "lo": 0.09302629758283926,
+        "hi": 0.3683121909356081,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.2731568615890586,
+        "lo": 0.13557337793091692,
+        "hi": 0.4141076848992437,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.09957159125094128,
+        "lo": -0.034958272158265975,
+        "hi": 0.23387384710271486,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.3157341711827413,
+        "lo": 0.18796506871024393,
+        "hi": 0.43020512335150835,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    }
+  },
+  "common_sites": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.39444444444444443,
+        "lo": 0.1875,
+        "hi": 0.6125148809523808,
+        "n_pos": 18,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 40,
+        "n_within_site_pairs": 40,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.4611111111111111,
+        "lo": 0.25,
+        "hi": 0.6666666666666666,
+        "n_pos": 18,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 40,
+        "n_within_site_pairs": 40,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.4722222222222222,
+        "lo": 0.25,
+        "hi": 0.6875,
+        "n_pos": 18,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 40,
+        "n_within_site_pairs": 40,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.4722222222222222,
+        "lo": 0.2361111111111111,
+        "hi": 0.7,
+        "n_pos": 18,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 40,
+        "n_within_site_pairs": 40,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.3888888888888889,
+        "lo": 0.1794871794871795,
+        "hi": 0.5972656249999994,
+        "n_pos": 18,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 40,
+        "n_within_site_pairs": 40,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5444444444444444,
+        "lo": 0.32142857142857145,
+        "hi": 0.756979166666666,
+        "n_pos": 18,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 40,
+        "n_within_site_pairs": 40,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.4444444444444444,
+        "lo": 0.22683531746031746,
+        "hi": 0.6666666666666666,
+        "n_pos": 18,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 40,
+        "n_within_site_pairs": 40,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.6555555555555556,
+        "lo": 0.47916666666666663,
+        "hi": 0.8250189393939391,
+        "n_pos": 25,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 48,
+        "n_within_site_pairs": 48,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5666666666666667,
+        "lo": 0.37033730158730166,
+        "hi": 0.7501225490196062,
+        "n_pos": 25,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 48,
+        "n_within_site_pairs": 48,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.6777777777777777,
+        "lo": 0.4621212121212121,
+        "hi": 0.8630952380952381,
+        "n_pos": 25,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 48,
+        "n_within_site_pairs": 48,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.5722222222222222,
+        "lo": 0.34801879084967324,
+        "hi": 0.7833333333333333,
+        "n_pos": 25,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 48,
+        "n_within_site_pairs": 48,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.45,
+        "lo": 0.2222222222222222,
+        "hi": 0.6805759803921567,
+        "n_pos": 25,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 48,
+        "n_within_site_pairs": 48,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6277777777777779,
+        "lo": 0.446078431372549,
+        "hi": 0.8055555555555555,
+        "n_pos": 25,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 48,
+        "n_within_site_pairs": 48,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.6888888888888889,
+        "lo": 0.5104166666666667,
+        "hi": 0.8465095029239763,
+        "n_pos": 25,
+        "n_neg": 34,
+        "n_sites": 15,
+        "n_pairs": 48,
+        "n_within_site_pairs": 48,
+        "n_boot": 5000
+      }
+    },
+    "reduced_minus_enhanced": {
+      "AlphaMissense": {
+        "estimate": 0.2611111111111111,
+        "lo": 0.06944444444444448,
+        "hi": 0.44230769230769224,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.10555555555555557,
+        "lo": -0.1166666666666667,
+        "hi": 0.32053571428571387,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.2055555555555555,
+        "lo": -0.07778645833333328,
+        "hi": 0.5,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.09999999999999998,
+        "lo": -0.19275173611111107,
+        "hi": 0.36574074074074064,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.061111111111111116,
+        "lo": -0.23077651515151515,
+        "hi": 0.36363636363636365,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.08333333333333348,
+        "lo": -0.14352904040404038,
+        "hi": 0.28703703703703703,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.24444444444444446,
+        "lo": -0.019240196078431412,
+        "hi": 0.4954861111111095,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    }
+  },
+  "fixed_mean": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.8648827579565698,
+        "lo": 0.802858277769836,
+        "hi": 0.9133832141080738,
+        "n_pos": 43,
+        "n_neg": 2898,
+        "n_sites": 646,
+        "n_pairs": 124614,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.7845204742676868,
+        "lo": 0.7248919183414357,
+        "hi": 0.8403214722705571,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.7911873550023683,
+        "lo": 0.7269624976588588,
+        "hi": 0.8549753699098946,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.8617455105923528,
+        "lo": 0.8038607316477673,
+        "hi": 0.9100687427070661,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.8112040523075194,
+        "lo": 0.7227709158335479,
+        "hi": 0.8868436937124683,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.7494481058994469,
+        "lo": 0.6473740980210111,
+        "hi": 0.8424287453685827,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.8243050148108307,
+        "lo": 0.766113886034993,
+        "hi": 0.8739091847097515,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.8169578039499635,
+        "lo": 0.7934251636392804,
+        "hi": 0.839199772980091,
+        "n_pos": 915,
+        "n_neg": 2898,
+        "n_sites": 693,
+        "n_pairs": 2651670,
+        "n_within_site_pairs": 1714,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.8004515850045708,
+        "lo": 0.7778174877217143,
+        "hi": 0.8215456362726306,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.8187755806499335,
+        "lo": 0.7962327293153874,
+        "hi": 0.8399798042521617,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.8034262423803329,
+        "lo": 0.7811631050712751,
+        "hi": 0.8256586789099964,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.8123942160704328,
+        "lo": 0.7889804917967315,
+        "hi": 0.8348966109388315,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6940683238059835,
+        "lo": 0.6626934088347175,
+        "hi": 0.7251682594948129,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.8354578628137481,
+        "lo": 0.8142306275099435,
+        "hi": 0.8548628475406322,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      }
+    }
+  },
+  "own_minus_fixed": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": -0.01958848925481871,
+        "lo": -0.04715287760732092,
+        "hi": 0.01219683172634585,
+        "n_pos": 43,
+        "n_neg": 2898,
+        "n_sites": 646,
+        "n_pairs": 124614,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": -0.011435245763460222,
+        "lo": -0.042827773151445966,
+        "hi": 0.01788691685147404,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": -0.025619927591494118,
+        "lo": -0.06060711055199977,
+        "hi": 0.0059272477385586345,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": -0.08359891146414489,
+        "lo": -0.1471621515653001,
+        "hi": -0.034576776953531466,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": -0.0428550786298576,
+        "lo": -0.08074775655710374,
+        "hi": -0.009819568261090874,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": -0.009035008147963874,
+        "lo": -0.022707751143823007,
+        "hi": 0.004738168099357867,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": -0.03286077819075062,
+        "lo": -0.05861946194300427,
+        "hi": -0.007565276083494745,
+        "n_pos": 43,
+        "n_neg": 2897,
+        "n_sites": 645,
+        "n_pairs": 124571,
+        "n_within_site_pairs": 111,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.031134907435691583,
+        "lo": 0.021164360954512147,
+        "hi": 0.04212668748751457,
+        "n_pos": 915,
+        "n_neg": 2898,
+        "n_sites": 693,
+        "n_pairs": 2651670,
+        "n_within_site_pairs": 1714,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.02069344187052158,
+        "lo": 0.010275684521823675,
+        "hi": 0.03171226924746586,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.023221255789429573,
+        "lo": 0.013749221213508783,
+        "hi": 0.033309942606909886,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.0017797873510679851,
+        "lo": -0.009191583598262243,
+        "hi": 0.012826664119844608,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.021517333201834465,
+        "lo": 0.012037321358641512,
+        "hi": 0.03172715944775412,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.012789092164307903,
+        "lo": 0.009050763526656059,
+        "hi": 0.01672991327584307,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.023260326142618304,
+        "lo": 0.014694067872460062,
+        "hi": 0.032716087099846185,
+        "n_pos": 910,
+        "n_neg": 2897,
+        "n_sites": 692,
+        "n_pairs": 2636270,
+        "n_within_site_pairs": 1709,
+        "n_boot": 5000
+      }
+    }
+  },
+  "eligible_minus_all": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": -0.3346210338905852,
+        "lo": -0.45018926105389134,
+        "hi": -0.22507642104617356,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": -0.2486188902447849,
+        "lo": -0.3578430655035687,
+        "hi": -0.14831189939288314,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": -0.24684821558821401,
+        "lo": -0.34738475942570063,
+        "hi": -0.15724070072635302,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": -0.3123009505239386,
+        "lo": -0.4188496881616848,
+        "hi": -0.21208927493928836,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": -0.2964277914116519,
+        "lo": -0.4028080689854495,
+        "hi": -0.1996238977825446,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": -0.2014968415938475,
+        "lo": -0.30412913793100765,
+        "hi": -0.10552699073858768,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": -0.31886623990415236,
+        "lo": -0.4178525252219135,
+        "hi": -0.22084303806298142,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": -0.09717648773651899,
+        "lo": -0.11706599823490248,
+        "hi": -0.07847070919754229,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": -0.09137377648683931,
+        "lo": -0.11173779175141561,
+        "hi": -0.07146352360667646,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": -0.10443159468707774,
+        "lo": -0.12476704599945633,
+        "hi": -0.08457250735282042,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": -0.11349728962043659,
+        "lo": -0.1359503831085593,
+        "hi": -0.09189586198740389,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": -0.1045453001934169,
+        "lo": -0.12581332615194446,
+        "hi": -0.08313971099291775,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": -0.0923364442107586,
+        "lo": -0.12390049835964967,
+        "hi": -0.060296773735004534,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": -0.11077669185227801,
+        "lo": -0.129969268478354,
+        "hi": -0.09214788107988316,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    }
+  },
+  "within_minus_eligible": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": -0.0877623889894742,
+        "lo": -0.16372359287277807,
+        "hi": -0.011607764363430403,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": -0.019640328607422375,
+        "lo": -0.11239314591550209,
+        "hi": 0.06931959935174098,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": -0.061327797039830545,
+        "lo": -0.1768793077338706,
+        "hi": 0.058444682480789094,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": -0.03280653252603721,
+        "lo": -0.11834978782518883,
+        "hi": 0.0556365599499742,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": -0.032373303170251666,
+        "lo": -0.13973744812035044,
+        "hi": 0.07228969998765064,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": -0.020882220089563308,
+        "lo": -0.13594834031826056,
+        "hi": 0.09369952911978129,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": -0.07557520271033974,
+        "lo": -0.16582525700191586,
+        "hi": 0.012531461360979972,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": -0.033784200841941336,
+        "lo": -0.06241971314827274,
+        "hi": -0.003683516187782673,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": -0.0347899866352952,
+        "lo": -0.06373592720418043,
+        "hi": -0.0050496887157411045,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": -0.018981830926693477,
+        "lo": -0.047341986033290415,
+        "hi": 0.010688497577833928,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": -0.029718462704024007,
+        "lo": -0.05828707551269817,
+        "hi": -0.001275578633814433,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": -0.016661508394033575,
+        "lo": -0.046203048805885744,
+        "hi": 0.013048437549663627,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.0030846555594806757,
+        "lo": -0.03895102516939107,
+        "hi": 0.04694726309012535,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": -0.03520453191575912,
+        "lo": -0.0649263575325936,
+        "hi": -0.004324685571296817,
+        "n_pos": null,
+        "n_neg": null,
+        "n_sites": null,
+        "n_pairs": null,
+        "n_within_site_pairs": null,
+        "n_boot": 5000
+      }
+    }
+  },
+  "two_sem": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.5264130033247137,
+        "lo": 0.3192422126128884,
+        "hi": 0.7366392518052062,
+        "n_pos": 11,
+        "n_neg": 35,
+        "n_sites": 10,
+        "n_pairs": 38,
+        "n_within_site_pairs": 38,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5890284447728114,
+        "lo": 0.3234691632170908,
+        "hi": 0.8638126760116032,
+        "n_pos": 11,
+        "n_neg": 35,
+        "n_sites": 10,
+        "n_pairs": 38,
+        "n_within_site_pairs": 38,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.4405245659401552,
+        "lo": 0.21153582615505093,
+        "hi": 0.6858493449201412,
+        "n_pos": 11,
+        "n_neg": 35,
+        "n_sites": 10,
+        "n_pairs": 38,
+        "n_within_site_pairs": 38,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.43572220169929815,
+        "lo": 0.1888626044680167,
+        "hi": 0.7000136116152449,
+        "n_pos": 11,
+        "n_neg": 35,
+        "n_sites": 10,
+        "n_pairs": 38,
+        "n_within_site_pairs": 38,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.4872552641300333,
+        "lo": 0.24934839914429885,
+        "hi": 0.7504233302771739,
+        "n_pos": 11,
+        "n_neg": 35,
+        "n_sites": 10,
+        "n_pairs": 38,
+        "n_within_site_pairs": 38,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5679719246398228,
+        "lo": 0.34529717870854676,
+        "hi": 0.7824858757062146,
+        "n_pos": 11,
+        "n_neg": 35,
+        "n_sites": 10,
+        "n_pairs": 38,
+        "n_within_site_pairs": 38,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.41466568156630956,
+        "lo": 0.23581396634738078,
+        "hi": 0.5916243479812767,
+        "n_pos": 11,
+        "n_neg": 35,
+        "n_sites": 10,
+        "n_pairs": 38,
+        "n_within_site_pairs": 38,
+        "n_boot": 5000
+      }
+    },
+    "reduced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.7244357202894689,
+        "lo": 0.6891889412480183,
+        "hi": 0.7591738278364637,
+        "n_pos": 590,
+        "n_neg": 903,
+        "n_sites": 280,
+        "n_pairs": 1509,
+        "n_within_site_pairs": 1509,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.7133479886592431,
+        "lo": 0.6759594522528002,
+        "hi": 0.7499325001969812,
+        "n_pos": 588,
+        "n_neg": 902,
+        "n_sites": 279,
+        "n_pairs": 1507,
+        "n_within_site_pairs": 1507,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.7331018613633561,
+        "lo": 0.6969113634676009,
+        "hi": 0.7680985475195906,
+        "n_pos": 588,
+        "n_neg": 902,
+        "n_sites": 279,
+        "n_pairs": 1507,
+        "n_within_site_pairs": 1507,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.6784217446686116,
+        "lo": 0.6417872227035836,
+        "hi": 0.7136290950668,
+        "n_pos": 588,
+        "n_neg": 902,
+        "n_sites": 279,
+        "n_pairs": 1507,
+        "n_within_site_pairs": 1507,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.7254232238977689,
+        "lo": 0.6901138973032024,
+        "hi": 0.7614549534064393,
+        "n_pos": 588,
+        "n_neg": 902,
+        "n_sites": 279,
+        "n_pairs": 1507,
+        "n_within_site_pairs": 1507,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6163249373382093,
+        "lo": 0.5772012488725213,
+        "hi": 0.6564175733069657,
+        "n_pos": 588,
+        "n_neg": 902,
+        "n_sites": 279,
+        "n_pairs": 1507,
+        "n_within_site_pairs": 1507,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.722480174220323,
+        "lo": 0.6866847539454132,
+        "hi": 0.757721138784777,
+        "n_pos": 588,
+        "n_neg": 902,
+        "n_sites": 279,
+        "n_pairs": 1507,
+        "n_within_site_pairs": 1507,
+        "n_boot": 5000
+      }
+    }
+  },
+  "exclude_opposing": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.44258373205741636,
+        "lo": 0.3205837795806425,
+        "hi": 0.5697060462212052,
+        "n_pos": 33,
+        "n_neg": 84,
+        "n_sites": 25,
+        "n_pairs": 108,
+        "n_within_site_pairs": 108,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5283094098883574,
+        "lo": 0.3937460208893706,
+        "hi": 0.6626468454165534,
+        "n_pos": 33,
+        "n_neg": 84,
+        "n_sites": 25,
+        "n_pairs": 108,
+        "n_within_site_pairs": 108,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.47866826156299846,
+        "lo": 0.3382693563581853,
+        "hi": 0.6307943761625586,
+        "n_pos": 33,
+        "n_neg": 84,
+        "n_sites": 25,
+        "n_pairs": 108,
+        "n_within_site_pairs": 108,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.4531831472620947,
+        "lo": 0.31526713009228696,
+        "hi": 0.5915281277300161,
+        "n_pos": 33,
+        "n_neg": 84,
+        "n_sites": 25,
+        "n_pairs": 108,
+        "n_within_site_pairs": 108,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.4599946836788943,
+        "lo": 0.3208119604313973,
+        "hi": 0.605770674598895,
+        "n_pos": 33,
+        "n_neg": 84,
+        "n_sites": 25,
+        "n_pairs": 108,
+        "n_within_site_pairs": 108,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5421318447634238,
+        "lo": 0.40918813230927403,
+        "hi": 0.6757970728327636,
+        "n_pos": 33,
+        "n_neg": 84,
+        "n_sites": 25,
+        "n_pairs": 108,
+        "n_within_site_pairs": 108,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.41547049441786293,
+        "lo": 0.3021336202986832,
+        "hi": 0.5429121502060608,
+        "n_pos": 33,
+        "n_neg": 84,
+        "n_sites": 25,
+        "n_pairs": 108,
+        "n_within_site_pairs": 108,
+        "n_boot": 5000
+      }
+    },
+    "partial_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.6158354568620313,
+        "lo": 0.5428862293701316,
+        "hi": 0.6870094854807939,
+        "n_pos": 123,
+        "n_neg": 329,
+        "n_sites": 97,
+        "n_pairs": 387,
+        "n_within_site_pairs": 387,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.562348445881402,
+        "lo": 0.4869309519666622,
+        "hi": 0.63420583510125,
+        "n_pos": 120,
+        "n_neg": 328,
+        "n_sites": 96,
+        "n_pairs": 384,
+        "n_within_site_pairs": 384,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.5819678154162686,
+        "lo": 0.5100787638673658,
+        "hi": 0.6541241601110975,
+        "n_pos": 120,
+        "n_neg": 328,
+        "n_sites": 96,
+        "n_pairs": 384,
+        "n_within_site_pairs": 384,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.5442170622382246,
+        "lo": 0.4707060420788442,
+        "hi": 0.6207316428922225,
+        "n_pos": 120,
+        "n_neg": 328,
+        "n_sites": 96,
+        "n_pairs": 384,
+        "n_within_site_pairs": 384,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.5737012271291058,
+        "lo": 0.503043242904541,
+        "hi": 0.6452838977548574,
+        "n_pos": 120,
+        "n_neg": 328,
+        "n_sites": 96,
+        "n_pairs": 384,
+        "n_within_site_pairs": 384,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.6006135645528695,
+        "lo": 0.533389816582191,
+        "hi": 0.6661757205919863,
+        "n_pos": 120,
+        "n_neg": 328,
+        "n_sites": 96,
+        "n_pairs": 384,
+        "n_within_site_pairs": 384,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.5909141009625982,
+        "lo": 0.5221363543108682,
+        "hi": 0.6602991993175102,
+        "n_pos": 120,
+        "n_neg": 328,
+        "n_sites": 96,
+        "n_pairs": 384,
+        "n_within_site_pairs": 384,
+        "n_boot": 5000
+      }
+    }
+  },
+  "omit_72_93": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.4167694204685573,
+        "lo": 0.2748910139080014,
+        "hi": 0.5619410794526468,
+        "n_pos": 25,
+        "n_neg": 64,
+        "n_sites": 21,
+        "n_pairs": 76,
+        "n_within_site_pairs": 76,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.48361810815571604,
+        "lo": 0.316488957865973,
+        "hi": 0.6493793939087295,
+        "n_pos": 25,
+        "n_neg": 64,
+        "n_sites": 21,
+        "n_pairs": 76,
+        "n_within_site_pairs": 76,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.4307732957548001,
+        "lo": 0.26231520230875305,
+        "hi": 0.6074035420560587,
+        "n_pos": 25,
+        "n_neg": 64,
+        "n_sites": 21,
+        "n_pairs": 76,
+        "n_within_site_pairs": 76,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.40347014268099357,
+        "lo": 0.24464085677877437,
+        "hi": 0.5725349704540895,
+        "n_pos": 25,
+        "n_neg": 64,
+        "n_sites": 21,
+        "n_pairs": 76,
+        "n_within_site_pairs": 76,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.42610533732605244,
+        "lo": 0.25463777199842835,
+        "hi": 0.6092156855419764,
+        "n_pos": 25,
+        "n_neg": 64,
+        "n_sites": 21,
+        "n_pairs": 76,
+        "n_within_site_pairs": 76,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5061652281134402,
+        "lo": 0.3304629380710108,
+        "hi": 0.678951556067454,
+        "n_pos": 25,
+        "n_neg": 64,
+        "n_sites": 21,
+        "n_pairs": 76,
+        "n_within_site_pairs": 76,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.41914743702659857,
+        "lo": 0.2864688459850812,
+        "hi": 0.5541848794145512,
+        "n_pos": 25,
+        "n_neg": 64,
+        "n_sites": 21,
+        "n_pairs": 76,
+        "n_within_site_pairs": 76,
+        "n_boot": 5000
+      }
+    }
+  },
+  "omit_156_161": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.45250618811881194,
+        "lo": 0.3201612980808475,
+        "hi": 0.5908228703906078,
+        "n_pos": 29,
+        "n_neg": 73,
+        "n_sites": 23,
+        "n_pairs": 90,
+        "n_within_site_pairs": 90,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.4733910891089109,
+        "lo": 0.33140759978845047,
+        "hi": 0.6196803345658105,
+        "n_pos": 29,
+        "n_neg": 73,
+        "n_sites": 23,
+        "n_pairs": 90,
+        "n_within_site_pairs": 90,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.47594368811881194,
+        "lo": 0.3266983671504906,
+        "hi": 0.6264785201073544,
+        "n_pos": 29,
+        "n_neg": 73,
+        "n_sites": 23,
+        "n_pairs": 90,
+        "n_within_site_pairs": 90,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.480314047029703,
+        "lo": 0.32310973531858506,
+        "hi": 0.6325073396285962,
+        "n_pos": 29,
+        "n_neg": 73,
+        "n_sites": 23,
+        "n_pairs": 90,
+        "n_within_site_pairs": 90,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.4364170792079208,
+        "lo": 0.2870242867713459,
+        "hi": 0.5836659818803104,
+        "n_pos": 29,
+        "n_neg": 73,
+        "n_sites": 23,
+        "n_pairs": 90,
+        "n_within_site_pairs": 90,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5683787128712872,
+        "lo": 0.42573650974811295,
+        "hi": 0.7112122759464737,
+        "n_pos": 29,
+        "n_neg": 73,
+        "n_sites": 23,
+        "n_pairs": 90,
+        "n_within_site_pairs": 90,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.42094678217821785,
+        "lo": 0.2966565197535313,
+        "hi": 0.5572197450106503,
+        "n_pos": 29,
+        "n_neg": 73,
+        "n_sites": 23,
+        "n_pairs": 90,
+        "n_within_site_pairs": 90,
+        "n_boot": 5000
+      }
+    }
+  },
+  "omit_556_584": {
+    "enhanced_vs_normal": {
+      "AlphaMissense": {
+        "estimate": 0.4019488428745433,
+        "lo": 0.26734250968212686,
+        "hi": 0.5394172103080811,
+        "n_pos": 26,
+        "n_neg": 61,
+        "n_sites": 19,
+        "n_pairs": 82,
+        "n_within_site_pairs": 82,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.5154863406994955,
+        "lo": 0.3611288422955446,
+        "hi": 0.6568712001624044,
+        "n_pos": 26,
+        "n_neg": 61,
+        "n_sites": 19,
+        "n_pairs": 82,
+        "n_within_site_pairs": 82,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.44005568122498695,
+        "lo": 0.28788891090256385,
+        "hi": 0.5960411900904531,
+        "n_pos": 26,
+        "n_neg": 61,
+        "n_sites": 19,
+        "n_pairs": 82,
+        "n_within_site_pairs": 82,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.37893683661040556,
+        "lo": 0.23264660457753242,
+        "hi": 0.5193398646554959,
+        "n_pos": 26,
+        "n_neg": 61,
+        "n_sites": 19,
+        "n_pairs": 82,
+        "n_within_site_pairs": 82,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.4412737080215765,
+        "lo": 0.2861142496292299,
+        "hi": 0.5919990672197639,
+        "n_pos": 26,
+        "n_neg": 61,
+        "n_sites": 19,
+        "n_pairs": 82,
+        "n_within_site_pairs": 82,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5066121454672003,
+        "lo": 0.34392556775695876,
+        "hi": 0.660736807025215,
+        "n_pos": 26,
+        "n_neg": 61,
+        "n_sites": 19,
+        "n_pairs": 82,
+        "n_within_site_pairs": 82,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.3286062293370455,
+        "lo": 0.21327838734054674,
+        "hi": 0.45062390647739486,
+        "n_pos": 26,
+        "n_neg": 61,
+        "n_sites": 19,
+        "n_pairs": 82,
+        "n_within_site_pairs": 82,
+        "n_boot": 5000
+      }
+    }
+  },
+  "rescue_all": {
+    "impaired_vs_above_cutoff": {
+      "AlphaMissense": {
+        "estimate": 0.5663601834042471,
+        "lo": 0.523790332662599,
+        "hi": 0.6099515820556036,
+        "n_pos": 516,
+        "n_neg": 399,
+        "n_sites": 356,
+        "n_pairs": 205884,
+        "n_within_site_pairs": 447,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.6148359346196387,
+        "lo": 0.5754284639640811,
+        "hi": 0.655196079129061,
+        "n_pos": 515,
+        "n_neg": 395,
+        "n_sites": 355,
+        "n_pairs": 203425,
+        "n_within_site_pairs": 443,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.6413641391176109,
+        "lo": 0.6011063541499897,
+        "hi": 0.6815374002286169,
+        "n_pos": 515,
+        "n_neg": 395,
+        "n_sites": 355,
+        "n_pairs": 203425,
+        "n_within_site_pairs": 443,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.6595821555855967,
+        "lo": 0.6212257094608272,
+        "hi": 0.6977784957048735,
+        "n_pos": 515,
+        "n_neg": 395,
+        "n_sites": 355,
+        "n_pairs": 203425,
+        "n_within_site_pairs": 443,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.6520634140346565,
+        "lo": 0.6121649803567865,
+        "hi": 0.6924253090923842,
+        "n_pos": 515,
+        "n_neg": 395,
+        "n_sites": 355,
+        "n_pairs": 203425,
+        "n_within_site_pairs": 443,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5109647290156077,
+        "lo": 0.4665830109249546,
+        "hi": 0.5575271607408067,
+        "n_pos": 515,
+        "n_neg": 395,
+        "n_sites": 355,
+        "n_pairs": 203425,
+        "n_within_site_pairs": 443,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.6660046700258081,
+        "lo": 0.6244138595796732,
+        "hi": 0.7061312234097068,
+        "n_pos": 515,
+        "n_neg": 395,
+        "n_sites": 355,
+        "n_pairs": 203425,
+        "n_within_site_pairs": 443,
+        "n_boot": 5000
+      }
+    }
+  },
+  "rescue_no_shift": {
+    "impaired_vs_above_cutoff": {
+      "AlphaMissense": {
+        "estimate": 0.5759278361256981,
+        "lo": 0.5336170991565512,
+        "hi": 0.619762222521426,
+        "n_pos": 516,
+        "n_neg": 372,
+        "n_sites": 350,
+        "n_pairs": 191952,
+        "n_within_site_pairs": 420,
+        "n_boot": 5000
+      },
+      "ESM-1b": {
+        "estimate": 0.6255804136766568,
+        "lo": 0.5852253463318121,
+        "hi": 0.6656219202673261,
+        "n_pos": 515,
+        "n_neg": 368,
+        "n_sites": 349,
+        "n_pairs": 189520,
+        "n_within_site_pairs": 416,
+        "n_boot": 5000
+      },
+      "REVEL": {
+        "estimate": 0.6477047277332207,
+        "lo": 0.6075451764426142,
+        "hi": 0.6876786350139905,
+        "n_pos": 515,
+        "n_neg": 368,
+        "n_sites": 349,
+        "n_pairs": 189520,
+        "n_within_site_pairs": 416,
+        "n_boot": 5000
+      },
+      "CADD": {
+        "estimate": 0.6678081468974251,
+        "lo": 0.6293578751609067,
+        "hi": 0.7062568124816739,
+        "n_pos": 515,
+        "n_neg": 368,
+        "n_sites": 349,
+        "n_pairs": 189520,
+        "n_within_site_pairs": 416,
+        "n_boot": 5000
+      },
+      "MutPred2": {
+        "estimate": 0.6585056986070071,
+        "lo": 0.6175412001984816,
+        "hi": 0.6989157770192773,
+        "n_pos": 515,
+        "n_neg": 368,
+        "n_sites": 349,
+        "n_pairs": 189520,
+        "n_within_site_pairs": 416,
+        "n_boot": 5000
+      },
+      "PrimateAI": {
+        "estimate": 0.5180297593921486,
+        "lo": 0.4733550368751884,
+        "hi": 0.5639846810935326,
+        "n_pos": 515,
+        "n_neg": 368,
+        "n_sites": 349,
+        "n_pairs": 189520,
+        "n_within_site_pairs": 416,
+        "n_boot": 5000
+      },
+      "LoGoFunc": {
+        "estimate": 0.6750949767834529,
+        "lo": 0.6339860342565661,
+        "hi": 0.7149608785957869,
+        "n_pos": 515,
+        "n_neg": 368,
+        "n_sites": 349,
+        "n_pairs": 189520,
+        "n_within_site_pairs": 416,
+        "n_boot": 5000
+      }
+    }
+  },
+  "eligibility": {
+    "enhanced_two_sem": 16,
+    "reduced_two_sem": 842,
+    "all_three_sites": [
+      72,
+      90,
+      93,
+      114,
+      132,
+      161,
+      218,
+      231,
+      242,
+      326,
+      556,
+      559,
+      566,
+      573,
+      574
+    ],
+    "partial_three_sites": [
+      72,
+      90,
+      114,
+      132,
+      218,
+      559
+    ],
+    "opposing_enhanced": 5,
+    "opposing_partial": 10
+  }
+}

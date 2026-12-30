@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper named under preferred-citation."
+title: "residue_matched: residue matched benchmarking of variant effect scores"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/EG-xry/residue-matched"
+authors:
+  - family-names: Gao
+    given-names: Zhou Quan Eric
+    affiliation: "Department of Neurosciences, University of California, San Diego"
+  - family-names: Shi
+    given-names: Linda
+preferred-citation:
+  type: unpublished
+  title: "Residue matched benchmarking separates what missense variant predictors know about a position from what they know about a substitution"
+  authors:
+    - family-names: Gao
+      given-names: Zhou Quan Eric
+    - family-names: Shi
+      given-names: Linda
+  year: 2026
+  notes: "Manuscript in preparation."

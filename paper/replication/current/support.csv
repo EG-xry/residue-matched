@@ -1,0 +1,8 @@
+rule,high,low,reference,high_sites,low_sites,ref_sites,high_ref_sites,low_ref_sites,high_low_sites,all_three_sites
+sqrt_2sd,23,190,245,19,66,71,18,60,16,15
+thomson_2sd,31,172,255,22,64,71,21,58,18,17
+emerge,44,237,177,28,71,68,24,62,23,19
+linear,30,190,238,21,66,70,19,59,18,16
+reciprocal,5,190,263,5,66,72,5,61,4,4
+min30cells,18,174,219,14,64,69,13,56,12,11
+ng_loss,0,190,268,0,66,72,0,61,0,0

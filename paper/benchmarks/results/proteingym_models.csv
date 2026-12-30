@@ -1,0 +1,96 @@
+model,name,model_type
+Site_Independent,Site-Independent,MSA
+EVmutation,EVmutation,MSA
+DeepSequence_single,DeepSequence (single),MSA
+DeepSequence_ensemble,DeepSequence (ensemble),MSA
+EVE_single,EVE (single),MSA
+EVE_ensemble,EVE (ensemble),MSA
+Unirep,Unirep,Single sequence
+Unirep_evotune,Unirep evotuned,MSA
+MSA_Transformer_single,MSA Transformer (single),MSA
+MSA_Transformer_ensemble,MSA Transformer (ensemble),MSA
+ESM1b,ESM-1b,Single sequence
+ESM1v_single,ESM-1v (single),Single sequence
+ESM1v_ensemble,ESM-1v (ensemble),Single sequence
+ESM2_8M,ESM2 (8M),Single sequence
+ESM2_35M,ESM2 (35M),Single sequence
+ESM2_150M,ESM2 (150M),Single sequence
+ESM2_650M,ESM2 (650M),Single sequence
+ESM2_3B,ESM2 (3B),Single sequence
+ESM2_15B,ESM2 (15B),Single sequence
+Wavenet,Wavenet,MSA
+RITA_s,RITA S,Single sequence
+RITA_m,RITA M,Single sequence
+RITA_l,RITA L,Single sequence
+RITA_xl,RITA XL,Single sequence
+Progen2_small,Progen2 S,Single sequence
+Progen2_medium,Progen2 M,Single sequence
+Progen2_base,Progen2 Base,Single sequence
+Progen2_large,Progen2 L,Single sequence
+Progen2_xlarge,Progen2 XL,Single sequence
+GEMME,GEMME,MSA
+VESPA,VESPA,Single sequence
+VESPAl,VESPAl,Single sequence
+VespaG,VespaG,Single sequence
+ProtGPT2,ProtGPT2,Single sequence
+Tranception_S_no_retrieval,Tranception S no retrieval,Single sequence
+Tranception_M_no_retrieval,Tranception M no retrieval,Single sequence
+Tranception_L_no_retrieval,Tranception L no retrieval,Single sequence
+Tranception_S,Tranception S,MSA
+Tranception_M,Tranception M,MSA
+Tranception_L,Tranception L,MSA
+TranceptEVE_S,TranceptEVE S,MSA
+TranceptEVE_M,TranceptEVE M,MSA
+TranceptEVE_L,TranceptEVE L,MSA
+CARP_38M,CARP (38M),Single sequence
+CARP_600K,CARP (600K),Single sequence
+CARP_640M,CARP (640M),Single sequence
+CARP_76M,CARP (76M),Single sequence
+MIF,MIF,Structure
+MIFST,MIF-ST,Single sequence & Structure
+ESM-IF1,ESM-IF1,Structure
+ProteinMPNN,ProteinMPNN,Structure
+ProtSSN_k10_h512,"ProtSSN (k=10, h=512)",Single sequence & Structure
+ProtSSN_k10_h768,"ProtSSN (k=10, h=768)",Single sequence & Structure
+ProtSSN_k10_h1280,"ProtSSN (k=10, h=1280)",Single sequence & Structure
+ProtSSN_k20_h512,"ProtSSN (k=20, h=512)",Single sequence & Structure
+ProtSSN_k20_h768,"ProtSSN (k=20, h=768)",Single sequence & Structure
+ProtSSN_k20_h1280,"ProtSSN (k=20, h=1280)",Single sequence & Structure
+ProtSSN_k30_h512,"ProtSSN (k=30, h=512)",Single sequence & Structure
+ProtSSN_k30_h768,"ProtSSN (k=30, h=768)",Single sequence & Structure
+ProtSSN_k30_h1280,"ProtSSN (k=30, h=1280)",Single sequence & Structure
+ProtSSN_ensemble,ProtSSN (ensemble),Single sequence & Structure
+SaProt_650M_AF2,SaProt (650M),Single sequence & Structure
+SaProt_35M_AF2,SaProt (35M),Single sequence & Structure
+PoET,PoET (200M),MSA
+MULAN_small,MULAN,Single sequence & Structure
+ProSST-20,ProSST (K=20),Single sequence & Structure
+ProSST-128,ProSST (K=128),Single sequence & Structure
+ProSST-512,ProSST (K=512),Single sequence & Structure
+ProSST-1024,ProSST (K=1024),Single sequence & Structure
+ProSST-2048,ProSST (K=2048),Single sequence & Structure
+ProSST-4096,ProSST (K=4096),Single sequence & Structure
+ESCOTT,ESCOTT,Structure & MSA
+VenusREM,VenusREM,Structure & MSA
+RSALOR,RSALOR,Structure & MSA
+S2F,S2F,Single sequence & Structure
+S2F_MSA,S2F-MSA,Structure & MSA
+S3F,S3F,Single sequence & Structure
+S3F_MSA,S3F-MSA,Structure & MSA
+SiteRM,SiteRM,MSA
+ESM3,ESM3 open (1.4B),"Single sequence, Structure & Function annotations"
+ESMC-300M,ESM-C (300M),Single sequence
+ESMC-600M,ESM-C (600M),Single sequence
+xTrimoPGLM-1B-MLM,xTrimoPGLM-1B-MLM,Single sequence
+xTrimoPGLM-3B-MLM,xTrimoPGLM-3B-MLM,Single sequence
+xTrimoPGLM-10B-MLM,xTrimoPGLM-10B-MLM,Single sequence
+xTrimoPGLM-1B-CLM,xTrimoPGLM-1B-CLM,Single sequence
+xTrimoPGLM-3B-CLM,xTrimoPGLM-3B-CLM,Single sequence
+xTrimoPGLM-7B-CLM,xTrimoPGLM-7B-CLM,Single sequence
+xTrimoPGLM-100B-int4,xTrimoPGLM-100B-int4,Single sequence
+Progen3_112m,Progen3 112m,Single sequence
+Progen3_219m,Progen3 219m,Single sequence
+Progen3_339m,Progen3 339m,Single sequence
+Progen3_762m,Progen3 762m,Single sequence
+Progen3_1b,Progen3 1B,Single sequence
+Progen3_3b,Progen3 3B,Single sequence

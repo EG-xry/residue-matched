@@ -1,0 +1,968 @@
+{
+ "rule": {
+  "min_eligible_residues": 20,
+  "min_substitutions_for_within_rho": 5,
+  "bootstrap": 10000,
+  "seed": 20261223
+ },
+ "assays": {
+  "all": 217,
+  "included": 201,
+  "proteins_included": 174,
+  "by_selection": {
+   "OrganismalFitness": 71,
+   "Stability": 65,
+   "Activity": 39,
+   "Expression": 16,
+   "Binding": 10
+  },
+  "single_substitutions": 692204,
+  "dropped_incomplete": 0,
+  "pair_share_median": 0.0053421790900201,
+  "pair_share_quartiles": [
+   0.0017905489955179,
+   0.0081848096614161
+  ],
+  "eligible_residues_median": 85.0,
+  "eligible_share_of_residues_median": 0.75,
+  "low_at_eligible_share_median": 0.8685714285714285
+ },
+ "models": {
+  "n": 95,
+  "spearman_rank_all_vs_within_auc": 0.9068029115341546,
+  "spearman_rank_all_vs_within_rho": 0.9223544232922734,
+  "pearson_all_vs_expected_auc": 0.9670140592008745,
+  "range_auc_all": [
+   0.5540647672028318,
+   0.7916010297880769
+  ],
+  "range_auc_within": [
+   0.5514994944211976,
+   0.749445841015246
+  ],
+  "range_auc_expected": [
+   0.5276922870930969,
+   0.7069400314450827
+  ],
+  "range_icc": [
+   0.24506325955301453,
+   0.8060638656854247
+  ],
+  "median_icc": 0.5799471149502861,
+  "median_position_share": 0.6383599217727387,
+  "top_all": [
+   "VenusREM",
+   "ProSST-2048",
+   "S3F_MSA",
+   "ProSST-4096",
+   "S2F_MSA",
+   "ProSST-1024",
+   "ESCOTT",
+   "S3F",
+   "ESM3",
+   "PoET"
+  ],
+  "top_within": [
+   "VenusREM",
+   "ProSST-2048",
+   "S3F_MSA",
+   "S2F_MSA",
+   "S3F",
+   "ESM3",
+   "ProtSSN_ensemble",
+   "VespaG",
+   "S2F",
+   "SaProt_650M_AF2"
+  ],
+  "largest_rank_changes": [
+   {
+    "model": "RSALOR",
+    "rank_auc_all": 12,
+    "rank_auc_within": 79,
+    "change": -67
+   },
+   {
+    "model": "VESPAl",
+    "rank_auc_all": 48,
+    "rank_auc_within": 80,
+    "change": -32
+   },
+   {
+    "model": "EVE_single",
+    "rank_auc_all": 36,
+    "rank_auc_within": 63,
+    "change": -27
+   },
+   {
+    "model": "EVE_ensemble",
+    "rank_auc_all": 31,
+    "rank_auc_within": 56,
+    "change": -25
+   },
+   {
+    "model": "ESCOTT",
+    "rank_auc_all": 7,
+    "rank_auc_within": 31,
+    "change": -24
+   },
+   {
+    "model": "ProSST-512",
+    "rank_auc_all": 11,
+    "rank_auc_within": 28,
+    "change": -17
+   },
+   {
+    "model": "ProtSSN_k10_h768",
+    "rank_auc_all": 38,
+    "rank_auc_within": 24,
+    "change": 14
+   },
+   {
+    "model": "SaProt_35M_AF2",
+    "rank_auc_all": 40,
+    "rank_auc_within": 25,
+    "change": 15
+   },
+   {
+    "model": "Progen2_large",
+    "rank_auc_all": 65,
+    "rank_auc_within": 48,
+    "change": 17
+   },
+   {
+    "model": "Unirep_evotune",
+    "rank_auc_all": 81,
+    "rank_auc_within": 62,
+    "change": 19
+   },
+   {
+    "model": "Tranception_L_no_retrieval",
+    "rank_auc_all": 69,
+    "rank_auc_within": 50,
+    "change": 19
+   },
+   {
+    "model": "MULAN_small",
+    "rank_auc_all": 83,
+    "rank_auc_within": 60,
+    "change": 23
+   }
+  ],
+  "below_blosum_within": 15
+ },
+ "model_types": {
+  "MSA": {
+   "auc_all": 0.7266,
+   "auc_altered_fixed": 0.7153,
+   "auc_eligible": 0.7046,
+   "auc_within": 0.7053,
+   "auc_expected": 0.6445,
+   "rho_all": 0.4067,
+   "rho_residue_mean": 0.3407,
+   "rho_within": 0.2777,
+   "icc": 0.5621,
+   "position_share": 0.6365,
+   "models": 19
+  },
+  "Single sequence": {
+   "auc_all": 0.6888,
+   "auc_altered_fixed": 0.6805,
+   "auc_eligible": 0.6686,
+   "auc_within": 0.6761,
+   "auc_expected": 0.6192,
+   "rho_all": 0.3373,
+   "rho_residue_mean": 0.2753,
+   "rho_within": 0.2375,
+   "icc": 0.5615,
+   "position_share": 0.6282,
+   "models": 45
+  },
+  "Single sequence & Structure": {
+   "auc_all": 0.7448,
+   "auc_altered_fixed": 0.7355,
+   "auc_eligible": 0.7223,
+   "auc_within": 0.726,
+   "auc_expected": 0.6583,
+   "rho_all": 0.4403,
+   "rho_residue_mean": 0.3563,
+   "rho_within": 0.3082,
+   "icc": 0.5971,
+   "position_share": 0.6445,
+   "models": 22
+  },
+  "Single sequence, Structure & Function annotations": {
+   "auc_all": 0.761,
+   "auc_altered_fixed": 0.7542,
+   "auc_eligible": 0.7431,
+   "auc_within": 0.7427,
+   "auc_expected": 0.6666,
+   "rho_all": 0.4731,
+   "rho_residue_mean": 0.3836,
+   "rho_within": 0.3337,
+   "icc": 0.5702,
+   "position_share": 0.6385,
+   "models": 1
+  },
+  "Structure": {
+   "auc_all": 0.6946,
+   "auc_altered_fixed": 0.6892,
+   "auc_eligible": 0.6749,
+   "auc_within": 0.6638,
+   "auc_expected": 0.6329,
+   "rho_all": 0.3614,
+   "rho_residue_mean": 0.3362,
+   "rho_within": 0.2267,
+   "icc": 0.4975,
+   "position_share": 0.6905,
+   "models": 3
+  },
+  "Structure & MSA": {
+   "auc_all": 0.7709,
+   "auc_altered_fixed": 0.7584,
+   "auc_eligible": 0.7385,
+   "auc_within": 0.7261,
+   "auc_expected": 0.6896,
+   "rho_all": 0.4864,
+   "rho_residue_mean": 0.4098,
+   "rho_within": 0.3111,
+   "icc": 0.6594,
+   "position_share": 0.7007,
+   "models": 5
+  }
+ },
+ "focus_models": [
+  "VenusREM",
+  "ESM1b",
+  "Site_Independent",
+  "GEMME",
+  "TranceptEVE_L"
+ ],
+ "contrasts": {
+  "VenusREM": {
+   "all": {
+    "est": 0.7916010297880769,
+    "lo": 0.7750942722399166,
+    "hi": 0.8071197228041959
+   },
+   "altered_fixed": {
+    "est": 0.7792548786575166,
+    "lo": 0.7621468862055452,
+    "hi": 0.7953943119773622
+   },
+   "eligible": {
+    "est": 0.7611096788588686,
+    "lo": 0.746258731654677,
+    "hi": 0.7750675319148856
+   },
+   "within": {
+    "est": 0.749445841015246,
+    "lo": 0.7339101329106044,
+    "hi": 0.7649088993449771
+   },
+   "expected": {
+    "est": 0.7033933709949846,
+    "lo": 0.688485092586874,
+    "hi": 0.7176608240948499
+   },
+   "swap": {
+    "est": -0.018145199798648058,
+    "lo": -0.0225371934995823,
+    "hi": -0.014215725627251522
+   },
+   "within_minus_all": {
+    "est": -0.04215518877283085,
+    "lo": -0.0522855288491483,
+    "hi": -0.03269419773405806
+   },
+   "all_minus_expected": {
+    "est": 0.08820765879309231,
+    "lo": 0.08231637424271908,
+    "hi": 0.09458187357845957
+   },
+   "minus_blosum_within": {
+    "est": 0.07631924434112078,
+    "lo": 0.06707979527724066,
+    "hi": 0.08554127025031272
+   },
+   "minus_blosum_all": {
+    "est": 0.17545287729368547,
+    "lo": 0.16161033054997975,
+    "hi": 0.189666393792635
+   },
+   "rho_all": {
+    "est": 0.5258005880793604,
+    "lo": 0.49921157570265795,
+    "hi": 0.5507909402881392
+   },
+   "rho_residue_mean": {
+    "est": 0.4363499418430001,
+    "lo": 0.4099646125815722,
+    "hi": 0.4617581092752122
+   },
+   "rho_within": {
+    "est": 0.3443430148488319,
+    "lo": 0.32250769569701404,
+    "hi": 0.3660241895431657
+   },
+   "rho_within_minus_blosum": {
+    "est": 0.10567988975474822,
+    "lo": 0.0923964725565669,
+    "hi": 0.11935607706994168
+   },
+   "icc": {
+    "est": 0.6556348450798419,
+    "lo": 0.634229659171586,
+    "hi": 0.6735938902031386
+   },
+   "assays_within_above_blosum": 178,
+   "assays_all_above_expected": 201
+  },
+  "ESM1b": {
+   "all": {
+    "est": 0.7090437288625686,
+    "lo": 0.6897562365975288,
+    "hi": 0.727443308028206
+   },
+   "altered_fixed": {
+    "est": 0.7003142581309829,
+    "lo": 0.6808356107033238,
+    "hi": 0.7188405010182587
+   },
+   "eligible": {
+    "est": 0.6856955080412159,
+    "lo": 0.6686006760920208,
+    "hi": 0.7015522396418897
+   },
+   "within": {
+    "est": 0.6903145882035717,
+    "lo": 0.6736241239529017,
+    "hi": 0.7064352208553831
+   },
+   "expected": {
+    "est": 0.6328316239200054,
+    "lo": 0.6187532544822485,
+    "hi": 0.6464265197604243
+   },
+   "swap": {
+    "est": -0.014618750089767082,
+    "lo": -0.019479125007985654,
+    "hi": -0.0102138627025089
+   },
+   "within_minus_all": {
+    "est": -0.01872914065899667,
+    "lo": -0.027450293734700388,
+    "hi": -0.009648200602287335
+   },
+   "all_minus_expected": {
+    "est": 0.07621210494256316,
+    "lo": 0.06867750658860204,
+    "hi": 0.08344929706185472
+   },
+   "minus_blosum_within": {
+    "est": 0.01718799152944666,
+    "lo": 0.0002771776043905754,
+    "hi": 0.032514978348223304
+   },
+   "minus_blosum_all": {
+    "est": 0.09289557636817716,
+    "lo": 0.07402932700092939,
+    "hi": 0.11096695330838384
+   },
+   "rho_all": {
+    "est": 0.3749491352757908,
+    "lo": 0.3409292439398557,
+    "hi": 0.4066330910897677
+   },
+   "rho_residue_mean": {
+    "est": 0.3080738651113793,
+    "lo": 0.27369671938922485,
+    "hi": 0.3412910917835819
+   },
+   "rho_within": {
+    "est": 0.2538774265318545,
+    "lo": 0.23204575064580102,
+    "hi": 0.2756775775756985
+   },
+   "rho_within_minus_blosum": {
+    "est": 0.015214301437770889,
+    "lo": -0.008223561971887217,
+    "hi": 0.0359145514814916
+   },
+   "icc": {
+    "est": 0.5610532386287396,
+    "lo": 0.5348687347325332,
+    "hi": 0.5853193708913457
+   },
+   "assays_within_above_blosum": 153,
+   "assays_all_above_expected": 196
+  },
+  "Site_Independent": {
+   "all": {
+    "est": 0.6927215890673561,
+    "lo": 0.6773139591790672,
+    "hi": 0.7081637487143244
+   },
+   "altered_fixed": {
+    "est": 0.6823868889910967,
+    "lo": 0.667214585252899,
+    "hi": 0.6977812370296134
+   },
+   "eligible": {
+    "est": 0.6823168764081421,
+    "lo": 0.6670590090227817,
+    "hi": 0.6972934018592373
+   },
+   "within": {
+    "est": 0.679159152407502,
+    "lo": 0.6652836094465647,
+    "hi": 0.6935098952139587
+   },
+   "expected": {
+    "est": 0.6169560906607585,
+    "lo": 0.6042836161528156,
+    "hi": 0.6300701139569201
+   },
+   "swap": {
+    "est": -7.001258295453449e-05,
+    "lo": -0.00556769085356176,
+    "hi": 0.004601646751452797
+   },
+   "within_minus_all": {
+    "est": -0.013562436659854122,
+    "lo": -0.025007386339375073,
+    "hi": -0.002381716941629381
+   },
+   "all_minus_expected": {
+    "est": 0.0757654984065976,
+    "lo": 0.0696443261013543,
+    "hi": 0.08197486263992741
+   },
+   "minus_blosum_within": {
+    "est": 0.006032555733376789,
+    "lo": -0.008161341246705318,
+    "hi": 0.01835594338204526
+   },
+   "minus_blosum_all": {
+    "est": 0.07657343657296475,
+    "lo": 0.060772377145527925,
+    "hi": 0.0928494753725532
+   },
+   "rho_all": {
+    "est": 0.3470717245892503,
+    "lo": 0.32148349398983767,
+    "hi": 0.37338637377855105
+   },
+   "rho_residue_mean": {
+    "est": 0.28924995772572437,
+    "lo": 0.26214425751213705,
+    "hi": 0.31707534972194074
+   },
+   "rho_within": {
+    "est": 0.24529262374707822,
+    "lo": 0.22541984916846158,
+    "hi": 0.26513833883498145
+   },
+   "rho_within_minus_blosum": {
+    "est": 0.006629498652994584,
+    "lo": -0.010424115824988695,
+    "hi": 0.022120087244834045
+   },
+   "icc": {
+    "est": 0.5396990499869329,
+    "lo": 0.5092456958548414,
+    "hi": 0.5681307591488078
+   },
+   "assays_within_above_blosum": 118,
+   "assays_all_above_expected": 201
+  },
+  "GEMME": {
+   "all": {
+    "est": 0.7453934266712475,
+    "lo": 0.7301821855201903,
+    "hi": 0.7606175605098797
+   },
+   "altered_fixed": {
+    "est": 0.7357798842661828,
+    "lo": 0.7206246848061176,
+    "hi": 0.7509780601689146
+   },
+   "eligible": {
+    "est": 0.7201488483197082,
+    "lo": 0.7063397230726064,
+    "hi": 0.733566846905282
+   },
+   "within": {
+    "est": 0.7146389590145882,
+    "lo": 0.6997474312426397,
+    "hi": 0.7294870144483465
+   },
+   "expected": {
+    "est": 0.6569397837871314,
+    "lo": 0.6434975298240072,
+    "hi": 0.6702306867013946
+   },
+   "swap": {
+    "est": -0.015631035946474504,
+    "lo": -0.02067268463829108,
+    "hi": -0.01068417237529071
+   },
+   "within_minus_all": {
+    "est": -0.030754467656659255,
+    "lo": -0.04294389382642388,
+    "hi": -0.017804218494486813
+   },
+   "all_minus_expected": {
+    "est": 0.08845364288411618,
+    "lo": 0.08228926897534047,
+    "hi": 0.09490431161354565
+   },
+   "minus_blosum_within": {
+    "est": 0.041512362340463016,
+    "lo": 0.03073659399620317,
+    "hi": 0.05070767078039219
+   },
+   "minus_blosum_all": {
+    "est": 0.1292452741768561,
+    "lo": 0.11491930641730899,
+    "hi": 0.14356788274288645
+   },
+   "rho_all": {
+    "est": 0.4410528059415119,
+    "lo": 0.4157044128304402,
+    "hi": 0.4669612755541979
+   },
+   "rho_residue_mean": {
+    "est": 0.3771688966082314,
+    "lo": 0.3477822856993001,
+    "hi": 0.4058720937873647
+   },
+   "rho_within": {
+    "est": 0.2932095649935985,
+    "lo": 0.27473600230916345,
+    "hi": 0.3128655473276659
+   },
+   "rho_within_minus_blosum": {
+    "est": 0.054546439899514895,
+    "lo": 0.04392639960764342,
+    "hi": 0.06502996599037655
+   },
+   "icc": {
+    "est": 0.5280954594242809,
+    "lo": 0.5008272912457319,
+    "hi": 0.555400579928356
+   },
+   "assays_within_above_blosum": 169,
+   "assays_all_above_expected": 200
+  },
+  "TranceptEVE_L": {
+   "all": {
+    "est": 0.7478964862448173,
+    "lo": 0.7316722208644597,
+    "hi": 0.7638452375740856
+   },
+   "altered_fixed": {
+    "est": 0.7361602663378438,
+    "lo": 0.7194177450628679,
+    "hi": 0.7520669914407081
+   },
+   "eligible": {
+    "est": 0.7247425392355848,
+    "lo": 0.7094858676909335,
+    "hi": 0.7389590740453628
+   },
+   "within": {
+    "est": 0.7237766150279256,
+    "lo": 0.7088750362098074,
+    "hi": 0.7386494585415206
+   },
+   "expected": {
+    "est": 0.6585942060871302,
+    "lo": 0.6451079737106568,
+    "hi": 0.6725892655179241
+   },
+   "swap": {
+    "est": -0.011417727102258713,
+    "lo": -0.015397417613748273,
+    "hi": -0.007670787503552359
+   },
+   "within_minus_all": {
+    "est": -0.024119871216891586,
+    "lo": -0.03608872882676376,
+    "hi": -0.012901802136706123
+   },
+   "all_minus_expected": {
+    "est": 0.08930228015768701,
+    "lo": 0.08285955069369297,
+    "hi": 0.09580196894669692
+   },
+   "minus_blosum_within": {
+    "est": 0.050650018353800355,
+    "lo": 0.04195835233585796,
+    "hi": 0.05886111103893285
+   },
+   "minus_blosum_all": {
+    "est": 0.13174833375042577,
+    "lo": 0.11713862369856086,
+    "hi": 0.14712354811731165
+   },
+   "rho_all": {
+    "est": 0.44457347986615686,
+    "lo": 0.41612281576889093,
+    "hi": 0.4718599985095457
+   },
+   "rho_residue_mean": {
+    "est": 0.3717430861499994,
+    "lo": 0.34356792952324555,
+    "hi": 0.3997326747299301
+   },
+   "rho_within": {
+    "est": 0.3004045656307481,
+    "lo": 0.2782791907752255,
+    "hi": 0.3227968224133515
+   },
+   "rho_within_minus_blosum": {
+    "est": 0.06174144053666444,
+    "lo": 0.04857727429671588,
+    "hi": 0.07444074483903591
+   },
+   "icc": {
+    "est": 0.5689614767602511,
+    "lo": 0.5434881670810774,
+    "hi": 0.5957064069440937
+   },
+   "assays_within_above_blosum": 179,
+   "assays_all_above_expected": 200
+  },
+  "BLOSUM62": {
+   "all": {
+    "est": 0.6161481524943915,
+    "lo": 0.608609279524054,
+    "hi": 0.6232915916482794
+   },
+   "altered_fixed": {
+    "est": 0.6196975474798853,
+    "lo": 0.6111236956219013,
+    "hi": 0.6278754749308804
+   },
+   "eligible": {
+    "est": 0.6319283526857888,
+    "lo": 0.6223732719530684,
+    "hi": 0.641125866715875
+   },
+   "within": {
+    "est": 0.6731265966741253,
+    "lo": 0.6603450239797738,
+    "hi": 0.6859325126738366
+   },
+   "expected": {
+    "est": 0.5224836414594418,
+    "lo": 0.519391476153485,
+    "hi": 0.5255172120177376
+   },
+   "swap": {
+    "est": 0.012230805205903427,
+    "lo": 0.009944518701175754,
+    "hi": 0.0147214489972581
+   },
+   "within_minus_all": {
+    "est": 0.05697844417973384,
+    "lo": 0.04984721298007404,
+    "hi": 0.06448211610001894
+   },
+   "all_minus_expected": {
+    "est": 0.09366451103494955,
+    "lo": 0.08802591344317688,
+    "hi": 0.09931338712980771
+   },
+   "minus_blosum_within": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "minus_blosum_all": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "rho_all": {
+    "est": 0.20753593961867342,
+    "lo": 0.19337062893198315,
+    "hi": 0.22119097048845385
+   },
+   "rho_residue_mean": {
+    "est": 0.1262510661098876,
+    "lo": 0.109056323777179,
+    "hi": 0.14202286909008643
+   },
+   "rho_within": {
+    "est": 0.23866312509408366,
+    "lo": 0.22004578684360793,
+    "hi": 0.2579198980632973
+   },
+   "rho_within_minus_blosum": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "icc": {
+    "est": 0.012012672084140856,
+    "lo": 0.008263831143716156,
+    "hi": 0.015725399941953117
+   },
+   "assays_within_above_blosum": 0,
+   "assays_all_above_expected": 200
+  }
+ },
+ "versus_blosum62": {
+  "auc_above": 71,
+  "auc_below": 9,
+  "auc_not_separated": 15,
+  "rho_above": 66,
+  "rho_below": 9,
+  "rho_not_separated": 20,
+  "auc_not_separated_models": [
+   "CARP_76M",
+   "ESM1v_single",
+   "ESM2_35M",
+   "Progen2_small",
+   "Progen3_219m",
+   "Progen3_339m",
+   "RITA_s",
+   "RSALOR",
+   "Site_Independent",
+   "Tranception_S_no_retrieval",
+   "VESPAl",
+   "Wavenet",
+   "xTrimoPGLM-100B-int4",
+   "xTrimoPGLM-1B-CLM",
+   "xTrimoPGLM-1B-MLM"
+  ],
+  "largest_auc_gain": 0.07631924434112078,
+  "median_auc_gain": 0.02665270537460211,
+  "all_above_expected": 95
+ },
+ "assay_score_icc": {
+  "est": 0.48672411887096495,
+  "lo": 0.4625299394347113,
+  "hi": 0.5105422946438821,
+  "median": 0.5204056481254007
+ },
+ "assay_residue_mean": {
+  "oracle_all": {
+   "est": 0.8347185053852026,
+   "lo": 0.8224177519561017,
+   "hi": 0.8464293489720603
+  },
+  "oracle_rho": {
+   "est": 0.6318474853677603,
+   "lo": 0.6100069702308383,
+   "hi": 0.6532611199439632
+  },
+  "best_minus_oracle": {
+   "est": -0.0431174755971258,
+   "lo": -0.05548522880122624,
+   "hi": -0.031235430177509495
+  }
+ },
+ "splits": {
+  "selection:Activity": {
+   "assays": 39,
+   "VenusREM": {
+    "auc_all": 0.7738806891891892,
+    "auc_expected": 0.6857062567567568,
+    "auc_eligible": 0.7406280405405405,
+    "auc_within": 0.7380384864864865,
+    "rho_all": 0.49359564864864863,
+    "rho_within": 0.3107249729729729
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6256935675675676,
+    "auc_expected": 0.5241060540540541,
+    "auc_eligible": 0.648679,
+    "auc_within": 0.686402472972973,
+    "rho_all": 0.22574640540540541,
+    "rho_within": 0.2459339189189189
+   },
+   "rank_correlation_all_vs_within": 0.8528835386338186
+  },
+  "selection:Binding": {
+   "assays": 10,
+   "VenusREM": {
+    "auc_all": 0.7847598,
+    "auc_expected": 0.7108739,
+    "auc_eligible": 0.7468798000000001,
+    "auc_within": 0.7353107,
+    "rho_all": 0.5094157,
+    "rho_within": 0.33210510000000004
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6058401,
+    "auc_expected": 0.5197635,
+    "auc_eligible": 0.6198381000000001,
+    "auc_within": 0.6691375,
+    "rho_all": 0.194031,
+    "rho_within": 0.2430594
+   },
+   "rank_correlation_all_vs_within": 0.8016937290033596
+  },
+  "selection:Expression": {
+   "assays": 16,
+   "VenusREM": {
+    "auc_all": 0.7837954375,
+    "auc_expected": 0.6778139999999999,
+    "auc_eligible": 0.7659991875000001,
+    "auc_within": 0.764691875,
+    "rho_all": 0.5192545625,
+    "rho_within": 0.385813375
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6368478750000001,
+    "auc_expected": 0.5229858125,
+    "auc_eligible": 0.650976,
+    "auc_within": 0.6911586249999999,
+    "rho_all": 0.24840687499999997,
+    "rho_within": 0.280280625
+   },
+   "rank_correlation_all_vs_within": 0.8622480403135498
+  },
+  "selection:OrganismalFitness": {
+   "assays": 71,
+   "VenusREM": {
+    "auc_all": 0.762301129943503,
+    "auc_expected": 0.6844761751412429,
+    "auc_eligible": 0.7333409816384179,
+    "auc_within": 0.7135616666666666,
+    "rho_all": 0.4707668446327683,
+    "rho_within": 0.2852948262711864
+   },
+   "BLOSUM62": {
+    "auc_all": 0.620770604519774,
+    "auc_expected": 0.5246187330508474,
+    "auc_eligible": 0.6336714788135592,
+    "auc_within": 0.6721625084745763,
+    "rho_all": 0.2230326638418079,
+    "rho_within": 0.2464407584745763
+   },
+   "rank_correlation_all_vs_within": 0.7611982082866742
+  },
+  "selection:Stability": {
+   "assays": 65,
+   "VenusREM": {
+    "auc_all": 0.8532680923076923,
+    "auc_expected": 0.7580965230769232,
+    "auc_eligible": 0.8187003846153847,
+    "auc_within": 0.795626476923077,
+    "rho_all": 0.6359701846153846,
+    "rho_within": 0.4077768
+   },
+   "BLOSUM62": {
+    "auc_all": 0.5915886153846153,
+    "auc_expected": 0.5209441076923076,
+    "auc_eligible": 0.6064771846153846,
+    "auc_within": 0.6467718769230769,
+    "rho_all": 0.14646275384615387,
+    "rho_within": 0.17760092307692305
+   },
+   "rank_correlation_all_vs_within": 0.9250279955207167
+  },
+  "binarization:manual": {
+   "assays": 84,
+   "VenusREM": {
+    "auc_all": 0.8277305968468468,
+    "auc_expected": 0.7339007162162162,
+    "auc_eligible": 0.7920577454954956,
+    "auc_within": 0.7847962297297297,
+    "rho_all": 0.5501730495495495,
+    "rho_within": 0.3402181801801802
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6250141981981981,
+    "auc_expected": 0.5264661554054054,
+    "auc_eligible": 0.6471038648648648,
+    "auc_within": 0.693873018018018,
+    "rho_all": 0.2052337972972973,
+    "rho_within": 0.2308211351351351
+   },
+   "rank_correlation_all_vs_within": 0.8779115341545353
+  },
+  "binarization:median": {
+   "assays": 117,
+   "VenusREM": {
+    "auc_all": 0.7800160532407406,
+    "auc_expected": 0.6957356550925927,
+    "auc_eligible": 0.7518209930555556,
+    "auc_within": 0.7296875300925925,
+    "rho_all": 0.5298055462962963,
+    "rho_within": 0.34217920138888896
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6021829861111111,
+    "auc_expected": 0.5200973310185185,
+    "auc_eligible": 0.6138493981481481,
+    "auc_within": 0.6484944722222222,
+    "rho_all": 0.1890658125,
+    "rho_within": 0.21619375000000002
+   },
+   "rank_correlation_all_vs_within": 0.9357782754759238
+  }
+ },
+ "sensitivity_min_eligible": {
+  "10": {
+   "assays": 207,
+   "VenusREM": {
+    "auc_all": 0.792004351186155,
+    "auc_expected": 0.7008783132859706,
+    "auc_within": 0.751212014809717
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6164487728643067,
+    "auc_expected": 0.5221607174200054,
+    "auc_within": 0.6723238956403645
+   }
+  },
+  "20": {
+   "assays": 201,
+   "VenusREM": {
+    "auc_all": 0.7916010297880769,
+    "auc_expected": 0.7033933709949846,
+    "auc_within": 0.749445841015246
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6161481524943915,
+    "auc_expected": 0.5224836414594418,
+    "auc_within": 0.6731265966741253
+   }
+  },
+  "50": {
+   "assays": 136,
+   "VenusREM": {
+    "auc_all": 0.7761238389038634,
+    "auc_expected": 0.6925244549724842,
+    "auc_within": 0.7356242503228886
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6136681340015724,
+    "auc_expected": 0.5219342700387466,
+    "auc_within": 0.6686033132243935
+   }
+  },
+  "100": {
+   "assays": 93,
+   "VenusREM": {
+    "auc_all": 0.7350581999218261,
+    "auc_expected": 0.6616569183005002,
+    "auc_within": 0.6978507769621638
+   },
+   "BLOSUM62": {
+    "auc_all": 0.6040880804096311,
+    "auc_expected": 0.5141664428158224,
+    "auc_within": 0.6662434211851157
+   }
+  }
+ },
+ "per_assay": {
+  "median_models_above_blosum_within": 73.0,
+  "assays_where_best_all_model_beats_blosum_within": 178,
+  "median_best_within_auc": 0.79493
+ }
+}

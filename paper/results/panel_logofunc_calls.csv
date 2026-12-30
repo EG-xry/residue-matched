@@ -1,0 +1,10 @@
+gene,mechanism_label,gof,lof,neutral
+KCNQ4,LoF,0,16,1
+PIEZO1,GoF,5,0,0
+PIEZO1,LoF,5,0,0
+PIEZO2,GoF,11,0,0
+PIEZO2,LoF,2,0,0
+PKD2,LoF,4,9,0
+TRPC6,GoF,7,0,0
+TRPV4,GoF,39,0,0
+TRPV4,LoF,2,0,0

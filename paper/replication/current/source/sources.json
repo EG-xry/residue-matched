@@ -1,0 +1,21 @@
+{
+  "assay": "https://doi.org/10.1016/j.ajhg.2022.05.003",
+  "source": "Table S1, sheet Table S1, nonempty serial IDs 1 to 458",
+  "grch38": "7:150944064-150978394",
+  "transcript": "ENST00000262186",
+  "dbNSFP": "dbNSFP 5.3.1a, academic access using analysis/a0_scores.py",
+  "logofunc": "https://doi.org/10.5281/zenodo.10126185",
+  "controls": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10840334.1/mmc2.xlsx",
+  "db_rows": 8258,
+  "lgf_rows": 8296,
+  "assayed_variants": 458,
+  "alleles": 501,
+  "sha256": {
+    "Ng2022_KCNH2_TableS1.xlsx": "d68f3f835b56b6ade73ddca709866dd4229db90c945d6d8237248905d919b345",
+    "Thomson2024.xlsx": "90be5651e7a7f0330a42fcae0981a681faaba6dfcf3651ca61643e8bc6bd2b73",
+    "dbnsfp_header.tsv": "7332fc4995447831e51384b00f4b1bfb73a252a3a8aa54949718cb02afafa1f3",
+    "KCNH2_dbnsfp.tsv": "eca5538b6bbfa80aea29adadedcf71b91bcd57f183c1fd37a1da878d9045339f",
+    "KCNH2_lgf.tsv": "646a11ef91c80fb05c66eef731d6b87abe3ac163388350a3238e65bd5291d8b4",
+    "KCNH2_alleles.csv": "ddc7c0b9d64d3f065040d344595141c111d99fcca240b0759becded725de9d19"
+  }
+}

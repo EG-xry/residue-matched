@@ -1,0 +1,47 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/lib/
+dist/
+.DS_Store
+*.tbi
+
+# logs of reproduce.sh
+paper/logs/
+
+# inputs fetched by paper/restore_inputs.py (DATA_SOURCES.md says why they are not here)
+paper/data/dbnsfp_*
+paper/data/kcnq4_dbnsfp_region.tsv
+paper/data/a0_sources.json
+paper/external/zheng2022/
+paper/external/gerasimavicius2023/
+paper/replication/kcnq1/DBNSFP.tsv
+paper/replication/kcnq1/KCNQ1Scores2_6.1.26.csv
+paper/replication/kcnq1/KCNQ1_compPred.csv
+paper/replication/current/source/*.xlsx
+paper/replication/current/source/KCNH2_alleles.csv
+
+# per variant tables written by paper/reproduce.sh (DATA_SOURCES.md says why they are not here)
+paper/data/kcnq4_assay_table.csv
+paper/data/kcnq4_synonymous_controls.csv
+paper/supplement/Table_S1_panel_variants.csv
+paper/supplement/Table_S2_kcnq4_assay_variants.csv
+paper/supplement/Table_S5_benign_variants.csv
+paper/supplement/Table_S7_clinvar_alleles.csv
+paper/supplement/Table_S9a_kcnq1.csv
+paper/supplement/Table_S10a_kcnh2_variants.csv
+paper/supplement/Table_S13a_surface_variants.csv
+paper/results/kcnq4_clinvar_by_class.csv
+paper/results/panel_clinvar_status_in_dbnsfp.csv
+paper/replication/current/kcnh2_variants.csv
+paper/external/panel/task6_mechanism_panel.csv
+paper/external/panel/expanded_mechanism_panel.csv
+paper/external/panel/s2_variant_mapping.csv
+paper/external/panel/s4_ddg_matrix.csv
+paper/external/panel/per_gene/KCNQ4_benchmark_joined_all_methods.csv
+paper/external/panel/per_gene/PIEZO1_benchmark_joined_all_methods.csv
+paper/external/panel/per_gene/PIEZO2_benchmark_joined_all_methods.csv
+paper/external/panel/per_gene/PKD2_benchmark_joined_all_methods.csv
+paper/external/panel/per_gene/TRPC6_benchmark_joined_all_methods.csv
+paper/external/panel/per_gene/TRPV4_benchmark_joined_all_methods.csv

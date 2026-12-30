@@ -1,0 +1,98 @@
+{
+ "assays": 217,
+ "models": 95,
+ "rho": {
+  "models_matched_by_name": 95,
+  "unmatched": [],
+  "largest_absolute_difference": 0.0005235155488041987,
+  "mean_absolute_difference": 0.0002626643646888049,
+  "within_rounding": 95,
+  "examples": {
+   "VenusREM": [
+    0.5182,
+    0.518
+   ],
+   "ProSST (K=2048)": [
+    0.5069,
+    0.507
+   ],
+   "ProSST (K=4096)": [
+    0.4983,
+    0.498
+   ],
+   "S3F-MSA": [
+    0.4959,
+    0.496
+   ],
+   "S2F-MSA": [
+    0.4882,
+    0.488
+   ]
+  },
+  "worst": {
+   "SaProt (35M)": [
+    0.4065,
+    0.407
+   ],
+   "RITA S": [
+    0.3045,
+    0.305
+   ],
+   "ProtSSN (k=10, h=512)": [
+    0.4295,
+    0.43
+   ],
+   "SiteRM": [
+    0.4235,
+    0.424
+   ]
+  }
+ },
+ "auc": {
+  "models_matched_by_name": 95,
+  "unmatched": [],
+  "largest_absolute_difference": 0.0005311465204654864,
+  "mean_absolute_difference": 0.0002467909655613931,
+  "within_rounding": 95,
+  "examples": {
+   "VenusREM": [
+    0.783,
+    0.783
+   ],
+   "ProSST (K=2048)": [
+    0.777,
+    0.777
+   ],
+   "ProSST (K=4096)": [
+    0.7726,
+    0.773
+   ],
+   "S3F-MSA": [
+    0.7712,
+    0.771
+   ],
+   "S2F-MSA": [
+    0.7673,
+    0.767
+   ]
+  },
+  "worst": {
+   "Unirep": [
+    0.6045,
+    0.605
+   ],
+   "RITA S": [
+    0.6675,
+    0.668
+   ],
+   "xTrimoPGLM-7B-CLM": [
+    0.5565,
+    0.556
+   ],
+   "xTrimoPGLM-1B-CLM": [
+    0.6895,
+    0.689
+   ]
+  }
+ }
+}
