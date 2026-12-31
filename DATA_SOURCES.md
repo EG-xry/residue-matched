@@ -1,14 +1,14 @@
-# Data sources and licences
+# Data sources and licenses
 
-Every file in this repository that holds data from another group is listed here with the terms under which that group released it. We read each licence at its source on 30 December 2026. A file is in the repository only when its source states a licence that allows redistribution; free download access was not taken as permission.
+Every file in this repository that holds data from another group is listed here with the terms under which that group released it. We read each license at its source on 30 December 2026. A file is in the repository only when its source states a license that allows redistribution; free download access was not taken as permission.
 
-| Source | Licence as stated by the source | Where we read it | In this repository |
+| Source | License as stated by the source | Where we read it | In this repository |
 |---|---|---|---|
-| KCNQ4 functional assay (Zheng et al. 2022, Genome Research) (doi:10.1101/gr.276562.122) | Article CC BY-NC 4.0; no separate licence on the supplemental data set | https://pmc.ncbi.nlm.nih.gov/articles/PMC9435748/ | no |
+| KCNQ4 functional assay (Zheng et al. 2022, Genome Research) (doi:10.1101/gr.276562.122) | Article CC BY-NC 4.0; no separate license on the supplemental data set | https://pmc.ncbi.nlm.nih.gov/articles/PMC9435748/ | no |
 | KCNH2 current and trafficking, Table S1 (Ng et al. 2022, Am J Hum Genet) (doi:10.1016/j.ajhg.2022.05.003) | Elsevier user license (no redistribution) | https://www.cell.com/ajhg/fulltext/S0002-9297(22)00209-9 | no |
-| KCNH2 benign controls, supplemental tables (Thomson et al. 2024, HGG Advances) (doi:10.1016/j.xhgg.2024.100270) | Article CC BY-NC-ND 4.0; no separate licence on the tables | https://pmc.ncbi.nlm.nih.gov/articles/PMC10840334/ | no |
-| KCNQ1 variant effect maps (Harvey et al. 2026, Circulation; GitHub GlazerLab/KCNQ1_MAVE) (doi:10.1161/CIRCULATIONAHA.126.080900) | Repository has no licence file | https://github.com/GlazerLab/KCNQ1_MAVE | no |
-| Predicted stability changes (Gerasimavicius et al. 2023, Protein Science) (doi:10.1002/pro.4688; doi:10.17605/OSF.IO/ZTV8A) | Article CC BY 4.0; no licence set on the OSF data set | https://osf.io/ztv8a/ | no |
+| KCNH2 benign controls, supplemental tables (Thomson et al. 2024, HGG Advances) (doi:10.1016/j.xhgg.2024.100270) | Article CC BY-NC-ND 4.0; no separate license on the tables | https://pmc.ncbi.nlm.nih.gov/articles/PMC10840334/ | no |
+| KCNQ1 variant effect maps (Harvey et al. 2026, Circulation; GitHub GlazerLab/KCNQ1_MAVE) (doi:10.1161/CIRCULATIONAHA.126.080900) | Repository has no license file | https://github.com/GlazerLab/KCNQ1_MAVE | no |
+| Predicted stability changes (Gerasimavicius et al. 2023, Protein Science) (doi:10.1002/pro.4688; doi:10.17605/OSF.IO/ZTV8A) | Article CC BY 4.0; no license set on the OSF data set | https://osf.io/ztv8a/ | no |
 | dbNSFP 5.3.1a, academic release (ESM-1b, REVEL, CADD, MutPred2, PrimateAI) (https://www.dbnsfp.org/) | CC BY-NC-ND 4.0 with registration; component scores keep their own terms | https://www.dbnsfp.org/license/ | no |
 | AlphaMissense scores for KCNQ4 from the AlphaFold Protein Structure Database (doi:10.1126/science.adg7492; doi:10.1093/nar/gkab1061) | CC BY 4.0 | https://alphafold.ebi.ac.uk/ and https://github.com/google-deepmind/alphamissense | yes |
 | LoGoFunc genome wide predictions (Stein et al. 2023, Genome Medicine) (doi:10.5281/zenodo.10126185; doi:10.1186/s13073-023-01261-9) | CC BY 4.0 | https://zenodo.org/records/10126185 | yes |

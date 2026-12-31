@@ -5,7 +5,7 @@
     python3 restore_inputs.py --download      fetch what a script can fetch, then report
     python3 restore_inputs.py --check         exit with an error if an input is missing
 
-Some inputs carry no licence that allows us to redistribute them (DATA_SOURCES.md), so
+Some inputs carry no license that allows us to redistribute them (DATA_SOURCES.md), so
 they are fetched from their sources. Every file is checked against the SHA-256 in
 inputs_manifest.json, which records the files used for the paper.
 

@@ -42,7 +42,7 @@ This folder holds the scripts, results, tables and figures of the paper. The res
 
 ## What is not in the repository
 
-The per variant tables (S1, S2, S5, S7, S9a, S10a and S13a) and the files they are built from carry measurements and scores that other groups released under terms that do not allow redistribution. [DATA_SOURCES.md](../DATA_SOURCES.md) gives the licence of each source, and `inputs_manifest.json` the SHA-256 of each file that was used. The per variant tables are published with the paper as supplementary data.
+The per variant tables (S1, S2, S5, S7, S9a, S10a and S13a) and the files they are built from carry measurements and scores that other groups released under terms that do not allow redistribution. [DATA_SOURCES.md](../DATA_SOURCES.md) gives the license of each source, and `inputs_manifest.json` the SHA-256 of each file that was used. The per variant tables are published with the paper as supplementary data.
 
 ## Recomputing
 

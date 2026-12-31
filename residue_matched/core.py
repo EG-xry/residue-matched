@@ -86,6 +86,20 @@ class Estimate:
         return out
 
 
+def _product(matrix: np.ndarray, vector: np.ndarray) -> np.ndarray:
+    """matrix @ vector, with a test of the result in place of floating point warnings.
+
+    Some BLAS builds (Apple Accelerate in the numpy wheels for macOS) set the divide, overflow and
+    invalid flags in this product although every operand is finite, and numpy reports each flag as a
+    RuntimeWarning. The flags are ignored here and the result is tested instead.
+    """
+    with np.errstate(divide="ignore", over="ignore", invalid="ignore"):
+        out = matrix @ vector
+    if np.isfinite(vector).all() and not np.isfinite(out).all():
+        raise FloatingPointError("the product of the bootstrap weights and the residue terms is not finite")
+    return out
+
+
 def _interval(draws: np.ndarray, level: float):
     if draws is None or np.all(np.isnan(draws)):
         return float("nan"), float("nan")
@@ -194,8 +208,8 @@ class ResiduePanel:
                   "n_altered": int((a & used[self.code]).sum()), "n_reference": int((b & used[self.code]).sum())}
         if not used.any():
             return Estimate(float("nan"), float("nan"), float("nan"), counts, np.full(len(self.M), np.nan))
-        d = self.M @ den
-        draws = np.where(d > 0, (self.M @ num) / np.where(d > 0, d, 1.0), np.nan)
+        d = _product(self.M, den)
+        draws = np.where(d > 0, _product(self.M, num) / np.where(d > 0, d, 1.0), np.nan)
         lo, hi = _interval(draws, self.level)
         return Estimate(float(num.sum() / den.sum()), lo, hi, counts, draws)
 
@@ -329,7 +343,7 @@ class ResiduePanel:
         counts = {"residues": int((den > 0).sum()), "pairs": int(den.sum())}
         if den.sum() == 0:
             return Estimate(float("nan"), float("nan"), float("nan"), counts, np.full(len(self.M), np.nan))
-        d = self.M @ den
-        draws = np.where(d > 0, (self.M @ num) / np.where(d > 0, d, 1.0), np.nan)
+        d = _product(self.M, den)
+        draws = np.where(d > 0, _product(self.M, num) / np.where(d > 0, d, 1.0), np.nan)
         lo, hi = _interval(draws, self.level)
         return Estimate(float(num.sum() / den.sum()), lo, hi, counts, draws)

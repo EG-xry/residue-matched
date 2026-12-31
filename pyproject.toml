@@ -13,7 +13,7 @@ authors = [{name = "Zhou Quan Eric Gao"}, {name = "Linda Shi"}]
 dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0"]
 
 [project.optional-dependencies]
-test = ["pytest>=7"]
+test = ["pytest>=7", "biopython>=1.80"]
 
 [tool.setuptools]
 packages = ["residue_matched"]

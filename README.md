@@ -36,14 +36,14 @@ The figures of the paper are in [paper/figures](paper/figures), each as PNG and 
 |---|---|
 | `residue_matched/`, `tests/` | the Python package and its tests |
 | `paper/` | the scripts, results, tables and figures of the paper; start with [paper/README.md](paper/README.md) |
-| [DATA_SOURCES.md](DATA_SOURCES.md) | every data set of another group that the paper uses, with its licence |
+| [DATA_SOURCES.md](DATA_SOURCES.md) | every data set of another group that the paper uses, with its license |
 
 ## Install
 
 Python 3.10 or later with numpy, scipy and pandas.
 
 ```
-pip install .
+pip install ".[test]"
 python -m pytest -q
 ```
 
@@ -102,6 +102,6 @@ python -m residue_matched variants.csv --position position --label class \
 
 Gao ZQE, Shi L. Residue matched benchmarking separates what missense variant predictors know about a position from what they know about a substitution. Manuscript in preparation, 2026.
 
-## Licence
+## License
 
-The code is under the MIT licence (LICENSE). Data from other groups keep the terms of their sources (DATA_SOURCES.md).
+The code is under the MIT license (LICENSE). Data from other groups keep the terms of their sources (DATA_SOURCES.md).
