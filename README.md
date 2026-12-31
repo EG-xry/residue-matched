@@ -8,8 +8,6 @@ A pooled benchmark compares every altered substitution with every reference subs
 
 **Residue matched benchmarking separates what missense variant predictors know about a position from what they know about a substitution**
 
-Zhou Quan Eric Gao and Linda Shi. Manuscript in preparation, 2026.
-
 ### Abstract
 
 **Motivation:** Benchmarks of missense variant effect predictors ask whether substitutions that alter protein function score higher than controls that do not. The controls usually come from across the protein, so a predictor can perform well from position alone, by knowing which residues are sensitive. Yet substitutions at one residue can leave function normal, enhance it or reduce it; whether a predictor tells them apart is seldom tested.
